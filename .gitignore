@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+runs/*/
+!runs/2026-12-18_main/
+!runs/2026-12-18_startup/
+tmp/

@@ -1,0 +1,32 @@
+{
+  "notice_id": "N14",
+  "title": "2026년 제11회 서울특별시 임기제공무원 경력경쟁임용시험 공고",
+  "organization": "서울특별시 인재채용과",
+  "url": "https://www.seoul.go.kr/news/news_employ.do?nttNo=470209",
+  "canonical_key": "seoul:2026-11th-fixed-term",
+  "category": "employment",
+  "deadline": "2026-11-23T18:00:00+09:00",
+  "collected_at": "2026-12-18",
+  "source_type": "public_notice",
+  "eligibility": {
+    "clauses": [
+      "지역·연령·성별: 제한 없음 (단, 남자의 경우 병역을 필하였거나 면제된 자)",
+      "접수기간 2026-11-19 ~ 2026-11-23"
+    ]
+  },
+  "requirements": [
+    "응시원서",
+    "이력서",
+    "자기소개서",
+    "직무수행계획서",
+    "주민등록초본",
+    "졸업증명서",
+    "경력증명서"
+  ],
+  "requirements_verified": true,
+  "body_excerpt": "공고 게시판의 채용마감일자는 2026-12-30으로 표시되지만 실제 응시원서 접수는 2026-11-19~11-23에 끝났다. 목록의 마감일만 보고 판단하면 안 되는 사례.",
+  "raw_text": "공고 게시판의 채용마감일자는 2026-12-30으로 표시되지만 실제 응시원서 접수는 2026-11-19~11-23에 끝났다. 목록의 마감일만 보고 판단하면 안 되는 사례.",
+  "contact": "02-3488-2343",
+  "version": 1,
+  "revision_note": ""
+}

@@ -1,0 +1,74 @@
+{
+  "N06": {
+    "notice_id": "N06",
+    "canonical_key": "mapo:2027-youth-digital-jobs",
+    "content_hash": "31b7654859674883",
+    "action": "SILENT",
+    "reason_code": "OUT_OF_SCOPE",
+    "summary": "현재 목표와 무관한 분야 — 말하지 않음",
+    "gates": [
+      {
+        "gate": "G1_중복",
+        "passed": true,
+        "reason": "처음 보는 내용 지문",
+        "evidence": [
+          "hash 31b7654859674883"
+        ]
+      },
+      {
+        "gate": "G2_상태",
+        "passed": true,
+        "reason": "미처리 건",
+        "evidence": []
+      },
+      {
+        "gate": "G3_마감",
+        "passed": true,
+        "reason": "마감 D-13",
+        "evidence": [
+          "마감 2026-12-31 18:00"
+        ]
+      },
+      {
+        "gate": "G4_자격",
+        "passed": true,
+        "reason": "자격 조항 충족",
+        "evidence": [
+          "연령: 만 39세 이하 (신청자 38세)",
+          "신분: 미취업자"
+        ]
+      },
+      {
+        "gate": "G5_여유",
+        "passed": true,
+        "reason": "준비 3일 / 남은 사용 가능일 12일",
+        "evidence": [
+          "제출서류 3종 → 작성 부담 2.5일 → 준비 3일 필요"
+        ]
+      },
+      {
+        "gate": "G6_정합",
+        "passed": false,
+        "reason": "현재 목표 'startup_funding'와 무관한 분야(employment)",
+        "evidence": [
+          "우선 분야: startup_funding, competition"
+        ]
+      }
+    ],
+    "evidence": [
+      "연령: 만 39세 이하 (신청자 38세)",
+      "신분: 미취업자"
+    ],
+    "metrics": {
+      "days_left": 13,
+      "required_prep_days": 3,
+      "prep_basis": [
+        "제출서류 3종 → 작성 부담 2.5일 → 준비 3일 필요"
+      ],
+      "usable_days": 12,
+      "feasible_start": "2026-12-18"
+    },
+    "delta": [],
+    "needs_check": []
+  }
+}

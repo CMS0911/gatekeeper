@@ -1,0 +1,12 @@
+{
+  "event_id": "E02",
+  "type": "notice_arrived",
+  "notice_id": "N02",
+  "received_at": "2026-12-18T10:02+09:00",
+  "requested_action": "decide",
+  "approval": {},
+  "notice_ids": [],
+  "batch_id": null,
+  "previous_content_hash": null,
+  "note": "마감 D-3 공고 — 일정상 준비 가능한지"
+}

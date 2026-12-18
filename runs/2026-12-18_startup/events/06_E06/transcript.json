@@ -1,0 +1,91 @@
+{
+  "event": "E06",
+  "messages": [
+    {
+      "role": "human",
+      "content": "[이벤트] 새 공고 도착 (2026-12-18T10:28+09:00)\n공고 ID: N05\n제목: [샘플] 2027 청년창업사관학교(서울) 입교생 모집 / 중소벤처기업진흥공단 서울지역본부\n요청: 판단만\n먼저 run_gate로 판정하고, 판정에 따라 행동해라."
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "run_gate",
+          "args": {
+            "notice_id": "N05"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "{\n  \"notice_id\": \"N05\",\n  \"canonical_key\": \"kosmes:2027-youth-academy\",\n  \"content_hash\": \"ad939cbcbb183fcf\",\n  \"action\": \"NOT_RECOMMENDED\",\n  \"reason_code\": \"INELIGIBLE\",\n  \"summary\": \"자격 조항 불충족 — 추천하지 않음\",\n  \"gates\": [\n    {\n      \"gate\": \"G1_중복\",\n      \"passed\": true,\n      \"reason\": \"처음 보는 내용 지문\",\n      \"evidence\": [\n        \"hash ad939cbcbb183fcf\"\n      ]\n    },\n    {\n      \"gate\": \"G2_상태\",\n      \"passed\": true,\n      \"reason\": \"미처리 건\",\n      \"evidence\": []\n    },\n    {\n      \"gate\": \"G3_마감\",\n      \"passed\": true,\n      \"reason\": \"마감 D-13\",\n      \"evidence\": [\n        \"마감 2026-12-31 18:00\"\n      ]\n    },\n    {\n      \"gate\": \"G4_자격\",\n      \"passed\": false,\n      \"reason\": \"연령 초과 — 공고 만 34세 이하, 신청자 만 38세\",\n      \"evidence\": [\n        \"연령 초과 — 공고 만 34세 이하, 신청자 만 38세\"\n      ]\n    }\n  ],\n  \"evidence\": [\n    \"연령: 만 34세 이하 (신청자 38세)\",\n    \"사업자등록: 미보유자 대상\",\n    \"만 34세 이하 예비창업자\",\n    \"사업자등록 3년 미만\"\n  ],\n  \"metrics\": {\n    \"days_left\": 13\n  },\n  \"delta\": [],\n  \"needs_check\": []\n}",
+      "name": "run_gate"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "write_decision",
+          "args": {
+            "notice_id": "N05",
+            "note": "연령 초과 (만 34세 이하, 신청자 만 38세)로 인한 자격 미달",
+            "reason_code": "INELIGIBLE",
+            "action": "NOT_RECOMMENDED"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "원장에 기록했다: NOT_RECOMMENDED/INELIGIBLE — 연령 초과 (만 34세 이하, 신청자 만 38세)로 인한 자격 미달",
+      "name": "write_decision"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "load_notice",
+          "args": {
+            "notice_id": "N05"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "{\n  \"notice_id\": \"N05\",\n  \"title\": \"[샘플] 2027 청년창업사관학교(서울) 입교생 모집\",\n  \"organization\": \"중소벤처기업진흥공단 서울지역본부\",\n  \"url\": \"https://www.kosmes.or.kr/ (샘플 — 실제 공고 아님)\",\n  \"category\": \"startup_funding\",\n  \"source_type\": \"synthetic_sample\",\n  \"deadline\": \"2026-12-31T18:00:00+09:00\",\n  \"collected_at\": \"2026-12-18\",\n  \"requirements\": [\n    \"입교신청서\",\n    \"사업계획서\",\n    \"대표자 이력서\"\n  ],\n  \"requirements_verified\": true,\n  \"eligibility\": {\n    \"age_max\": 34,\n    \"age_min\": null,\n    \"business_registered_required\": false,\n    \"employment_status\": null,\n    \"region\": null,\n    \"team_size_max\": null,\n    \"career_min_years\": null,\n    \"student_only\": null,\n    \"clauses\": [\n      \"만 34세 이하 예비창업자\",\n      \"사업자등록 3년 미만\"\n    ],\n    \"verification_needed\": []\n  },\n  \"contact\": \"02-769-6000\",\n  \"revision_note\": \"\",\n  \"body_excerpt\": \"청년 예비창업자 대상 사무공간·사업화 자금 지원. 만 34세 이하만 신청 가능.\",\n  \"raw_text\": \"청년 예비창업자 대상 사무공간·사업화 자금 지원. 만 34세 이하만 신청 가능.\"\n}",
+      "name": "load_notice"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "write_card",
+          "args": {
+            "content": "- 결론: 추천하지 않음 (NOT_RECOMMENDED)\n- 근거 조항: G4 자격 미달 — 공고 연령 요건은 '만 34세 이하'이나 신청자는 만 38세로 연령 초과\n- 대상 조건: 만 34세 이하 예비창업자 또는 사업자등록 3년 미만 창업자\n- 다음 행동: 본 공고는 지원 대상에 해당하지 않아 진행하지 않음. 연령 제한이 없는 타 창업지원 공고 확인 필요.",
+            "notice_id": "N05",
+            "kind": "판단카드"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "저장했다: cards/N05_verdict.md",
+      "name": "write_card"
+    },
+    {
+      "role": "ai",
+      "content": "- **결론**: 추천하지 않음 (NOT_RECOMMENDED)\n- **근거 조항**: G4 자격 미달 — 공고 자격 조건이 '만 34세 이하 예비창업자'이나 신청자 연령(만 38세)이 초과됨.\n- **대상 조건**: 만 34세 이하 / 사업자등록 3년 미만 창업자\n- **다음 행동**: 연령 제한이 없는 일반 창업지원 공고 확인 권장.",
+      "name": "gatekeeper"
+    }
+  ]
+}

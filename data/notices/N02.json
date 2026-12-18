@@ -1,0 +1,29 @@
+{
+  "notice_id": "N02",
+  "title": "2026년도 국회기록원 전문임기제공무원 다급(AI) 경력경쟁채용시험 공고",
+  "organization": "국회 국회기록원",
+  "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401704",
+  "canonical_key": "assembly:2026-records-ai-da",
+  "category": "employment",
+  "deadline": "2026-12-21T18:00:00+09:00",
+  "collected_at": "2026-12-18",
+  "source_type": "public_notice",
+  "eligibility": {
+    "verification_needed": [
+      "경력·학위 요건 원문 확인(공고문 자격요건 '자격증, 경력, 학위 등')",
+      "제출서류 목록 원문 확인(목록 자료에 없음)"
+    ]
+  },
+  "requirements": [
+    "응시원서",
+    "이력서",
+    "자기소개서",
+    "경력증명서"
+  ],
+  "requirements_verified": false,
+  "body_excerpt": "모집분야 일반행정업무 / 선발직급 전문임기제 다급 / 근무지 서울 영등포구. 접수 2026-12-07~12-21, 온라인 접수(gosi.assembly.go.kr). 자격요건은 공고문 참조.",
+  "raw_text": "모집분야 일반행정업무 / 선발직급 전문임기제 다급 / 근무지 서울 영등포구. 접수 2026-12-07~12-21, 온라인 접수(gosi.assembly.go.kr). 자격요건은 공고문 참조.",
+  "contact": "02-6788-3434",
+  "version": 1,
+  "revision_note": ""
+}

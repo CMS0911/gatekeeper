@@ -1,0 +1,33 @@
+{
+  "requested": true,
+  "payload": {
+    "action_requests": [
+      {
+        "name": "send_application",
+        "args": {
+          "channel": "portal",
+          "recipient": "국회예산정책처 채용담당자",
+          "notice_id": "N08"
+        },
+        "description": "Tool execution requires approval\n\nTool: send_application\nArgs: {'channel': 'portal', 'recipient': '국회예산정책처 채용담당자', 'notice_id': 'N08'}"
+      }
+    ],
+    "review_configs": [
+      {
+        "action_name": "send_application",
+        "allowed_decisions": [
+          "approve",
+          "edit",
+          "reject",
+          "respond"
+        ]
+      }
+    ]
+  },
+  "mode": "approve",
+  "reason": "초안 확인함, 보내도 된다",
+  "decision": {
+    "type": "approve"
+  },
+  "outbox_after": 1
+}

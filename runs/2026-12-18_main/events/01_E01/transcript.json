@@ -1,0 +1,53 @@
+{
+  "event": "E01",
+  "messages": [
+    {
+      "role": "human",
+      "content": "[이벤트] 새 공고 도착 (2026-12-18T09:55+09:00)\n공고 ID: N01\n제목: [샘플] 2027 송파구 청년 창업스쿨 1기 참여자 모집 / 송파구청 일자리정책과\n요청: 판단만\n먼저 run_gate로 판정하고, 판정에 따라 행동해라."
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "run_gate",
+          "args": {
+            "notice_id": "N01"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "{\n  \"notice_id\": \"N01\",\n  \"canonical_key\": \"songpa:2027-youth-startup-school\",\n  \"content_hash\": \"a3932d1c1c1449ff\",\n  \"action\": \"SILENT\",\n  \"reason_code\": \"OUT_OF_SCOPE\",\n  \"summary\": \"현재 목표와 무관한 분야 — 말하지 않음\",\n  \"gates\": [\n    {\n      \"gate\": \"G1_중복\",\n      \"passed\": true,\n      \"reason\": \"처음 보는 내용 지문\",\n      \"evidence\": [\n        \"hash a3932d1c1c1449ff\"\n      ]\n    },\n    {\n      \"gate\": \"G2_상태\",\n      \"passed\": true,\n      \"reason\": \"미처리 건\",\n      \"evidence\": []\n    },\n    {\n      \"gate\": \"G3_마감\",\n      \"passed\": true,\n      \"reason\": \"마감 D-12\",\n      \"evidence\": [\n        \"마감 2026-12-30 18:00\"\n      ]\n    },\n    {\n      \"gate\": \"G4_자격\",\n      \"passed\": true,\n      \"reason\": \"자격 조항 충족\",\n      \"evidence\": [\n        \"연령: 만 39세 이하 (신청자 38세)\",\n        \"사업자등록: 미보유자 대상\",\n        \"지역: 서울/송파\",\n        \"서울시 거주 만 39세 이하 예비창업자\",\n        \"사업자등록 없는 자\"\n      ]\n    },\n    {\n      \"gate\": \"G5_여유\",\n      \"passed\": true,\n      \"reason\": \"준비 3일 / 남은 사용 가능일 11일\",\n      \"evidence\": [\n        \"제출서류 2종 → 작성 부담 2.5일 → 준비 3일 필요\",\n        \"작성 부담 큰 서류: 사업계획서\"\n      ]\n    },\n    {\n      \"gate\": \"G6_정합\",\n      \"passed\": false,\n      \"reason\": \"현재 목표 'employment'와 무관한 분야(startup_funding)\",\n      \"evidence\": [\n        \"우선 분야: employment, competition\"\n      ]\n    }\n  ],\n  \"evidence\": [\n    \"연령: 만 39세 이하 (신청자 38세)\",\n    \"사업자등록: 미보유자 대상\",\n    \"지역: 서울/송파\",\n    \"서울시 거주 만 39세 이하 예비창업자\",\n    \"사업자등록 없는 자\"\n  ],\n  \"metrics\": {\n    \"days_left\": 12,\n    \"required_prep_days\": 3,\n    \"prep_basis\": [\n      \"제출서류 2종 → 작성 부담 2.5일 → 준비 3일 필요\",\n      \"작성 부담 큰 서류: 사업계획서\"\n    ],\n    \"usable_days\": 11,\n    \"feasible_start\": \"2026-12-18\"\n  },\n  \"delta\": [],\n  \"needs_check\": []\n}",
+      "name": "run_gate"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "write_decision",
+          "args": {
+            "note": "G6 정합 판문 탈락: 현재 목표(employment)와 무관한 창업 지원 공고 (OUT_OF_SCOPE)",
+            "action": "SILENT",
+            "notice_id": "N01",
+            "reason_code": "OUT_OF_SCOPE"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "원장에 기록했다: SILENT/OUT_OF_SCOPE — G6 정합 판문 탈락: 현재 목표(employment)와 무관한 창업 지원 공고 (OUT_OF_SCOPE)",
+      "name": "write_decision"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "name": "gatekeeper"
+    }
+  ]
+}

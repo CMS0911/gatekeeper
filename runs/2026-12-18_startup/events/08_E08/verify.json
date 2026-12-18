@@ -1,0 +1,8 @@
+[
+  {
+    "notice_id": "N07",
+    "expected": "SILENT/OUT_OF_SCOPE",
+    "recorded": "SILENT/OUT_OF_SCOPE",
+    "match": true
+  }
+]

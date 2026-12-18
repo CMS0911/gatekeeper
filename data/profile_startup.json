@@ -1,0 +1,23 @@
+{
+  "name": "최민서",
+  "birth_date": "1988-09-11",
+  "region": "서울 송파구",
+  "career_summary": "지방행정 7년 10개월, 생성형 AI 프로덕트 기획·바이브코딩 병행",
+  "career_years": 7.83,
+  "business_registered": false,
+  "employment_status": "미취업자",
+  "team_size": 1,
+  "goal": "startup_funding",
+  "preferences": {
+    "min_prep_days": 2,
+    "max_items_per_day": 3,
+    "daily_capacity_hours": 2.0,
+    "category_priority": [
+      "startup_funding",
+      "competition",
+      "training",
+      "employment"
+    ],
+    "note": "개인화 A/B — goal만 startup_funding으로 바꾼 사본"
+  }
+}

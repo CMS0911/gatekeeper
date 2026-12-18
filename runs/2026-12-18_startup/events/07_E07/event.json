@@ -1,0 +1,12 @@
+{
+  "event_id": "E07",
+  "type": "notice_updated",
+  "notice_id": "N06",
+  "received_at": "2026-12-18T10:35+09:00",
+  "requested_action": "decide",
+  "approval": {},
+  "notice_ids": [],
+  "batch_id": null,
+  "previous_content_hash": "seed-N06-v1",
+  "note": "변경 공고 — 마감 연장·서류 축소"
+}

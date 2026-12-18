@@ -1,0 +1,28 @@
+{
+  "notice_id": "N17",
+  "title": "[샘플] 2027 상반기 서울 청년 구직활동 지원사업",
+  "organization": "서울특별시 일자리정책과",
+  "url": "https://www.seoul.go.kr/ (샘플 — 실제 공고 아님)",
+  "canonical_key": "seoul:2027-youth-job-search",
+  "category": "employment",
+  "deadline": "2026-12-31T18:00:00+09:00",
+  "collected_at": "2026-12-18",
+  "source_type": "synthetic_sample",
+  "eligibility": {
+    "age_min": 19,
+    "age_max": 39,
+    "employment_status": [
+      "미취업자"
+    ]
+  },
+  "requirements": [
+    "참여신청서",
+    "자기소개서"
+  ],
+  "requirements_verified": true,
+  "body_excerpt": "미취업 청년 구직활동비 월 50만원, 6개월. 월 1회 구직활동 인증 필요.",
+  "raw_text": "미취업 청년 구직활동비 월 50만원, 6개월. 월 1회 구직활동 인증 필요.",
+  "contact": "",
+  "version": 1,
+  "revision_note": ""
+}

@@ -1,0 +1,53 @@
+{
+  "event": "E05",
+  "messages": [
+    {
+      "role": "human",
+      "content": "[이벤트] 새 공고 도착 (2026-12-18T10:21+09:00)\n공고 ID: N04\n제목: 서울특별시 성북구의회 시간선택제임기제공무원 마급(일반행정) 채용 공고 / 서울특별시 성북구의회 의회사무국\n요청: 판단만\n먼저 run_gate로 판정하고, 판정에 따라 행동해라."
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "run_gate",
+          "args": {
+            "notice_id": "N04"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "{\n  \"notice_id\": \"N04\",\n  \"canonical_key\": \"seongbuk:2026-council-admin\",\n  \"content_hash\": \"9ebf99dde43373c7\",\n  \"action\": \"SILENT\",\n  \"reason_code\": \"EXPIRED\",\n  \"summary\": \"마감이 지난 공고 — 기록만 남김\",\n  \"gates\": [\n    {\n      \"gate\": \"G1_중복\",\n      \"passed\": true,\n      \"reason\": \"처음 보는 내용 지문\",\n      \"evidence\": [\n        \"hash 9ebf99dde43373c7\"\n      ]\n    },\n    {\n      \"gate\": \"G2_상태\",\n      \"passed\": true,\n      \"reason\": \"미처리 건\",\n      \"evidence\": []\n    },\n    {\n      \"gate\": \"G3_마감\",\n      \"passed\": false,\n      \"reason\": \"마감 경과 (2026-12-14)\",\n      \"evidence\": [\n        \"기준일 2026-12-18\"\n      ]\n    }\n  ],\n  \"evidence\": [],\n  \"metrics\": {},\n  \"delta\": [],\n  \"needs_check\": []\n}",
+      "name": "run_gate"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "write_decision",
+          "args": {
+            "note": "마감일(2026-12-14) 경과로 인한 침묵",
+            "notice_id": "N04",
+            "reason_code": "EXPIRED",
+            "action": "SILENT"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "원장에 기록했다: SILENT/EXPIRED — 마감일(2026-12-14) 경과로 인한 침묵",
+      "name": "write_decision"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "name": "gatekeeper"
+    }
+  ]
+}

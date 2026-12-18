@@ -1,0 +1,30 @@
+{
+  "notice_id": "N05",
+  "title": "[샘플] 2027 청년창업사관학교(서울) 입교생 모집",
+  "organization": "중소벤처기업진흥공단 서울지역본부",
+  "url": "https://www.kosmes.or.kr/ (샘플 — 실제 공고 아님)",
+  "canonical_key": "kosmes:2027-youth-academy",
+  "category": "startup_funding",
+  "deadline": "2026-12-31T18:00:00+09:00",
+  "collected_at": "2026-12-18",
+  "source_type": "synthetic_sample",
+  "eligibility": {
+    "age_max": 34,
+    "business_registered_required": false,
+    "clauses": [
+      "만 34세 이하 예비창업자",
+      "사업자등록 3년 미만"
+    ]
+  },
+  "requirements": [
+    "입교신청서",
+    "사업계획서",
+    "대표자 이력서"
+  ],
+  "requirements_verified": true,
+  "body_excerpt": "청년 예비창업자 대상 사무공간·사업화 자금 지원. 만 34세 이하만 신청 가능.",
+  "raw_text": "청년 예비창업자 대상 사무공간·사업화 자금 지원. 만 34세 이하만 신청 가능.",
+  "contact": "02-769-6000",
+  "version": 1,
+  "revision_note": ""
+}

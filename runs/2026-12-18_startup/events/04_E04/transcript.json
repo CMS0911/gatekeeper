@@ -1,0 +1,53 @@
+{
+  "event": "E04",
+  "messages": [
+    {
+      "role": "human",
+      "content": "[이벤트] 새 공고 도착 (2026-12-18T10:15+09:00)\n공고 ID: N03\n제목: [샘플] 2027 청년 일경험(체험형 인턴) 지원사업 / 고용노동부 서울지방고용노동청\n요청: 판단만\n먼저 run_gate로 판정하고, 판정에 따라 행동해라."
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "run_gate",
+          "args": {
+            "notice_id": "N03"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "{\n  \"notice_id\": \"N03\",\n  \"canonical_key\": \"moel:2027-youth-experience\",\n  \"content_hash\": \"b7fcb6bc69c12b2a\",\n  \"action\": \"SILENT\",\n  \"reason_code\": \"ALREADY_HANDLED\",\n  \"summary\": \"이미 지원·정리한 공고 — 말하지 않음\",\n  \"gates\": [\n    {\n      \"gate\": \"G1_중복\",\n      \"passed\": true,\n      \"reason\": \"처음 보는 내용 지문\",\n      \"evidence\": [\n        \"hash b7fcb6bc69c12b2a\"\n      ]\n    },\n    {\n      \"gate\": \"G2_상태\",\n      \"passed\": false,\n      \"reason\": \"이미 처리 완료 (APPLIED, 2026-12-15)\",\n      \"evidence\": [\n        \"원장: 데모 시드 — 2027 청년 일경험 지원사업에 이미 지원 완료\"\n      ]\n    }\n  ],\n  \"evidence\": [],\n  \"metrics\": {},\n  \"delta\": [],\n  \"needs_check\": []\n}",
+      "name": "run_gate"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "write_decision",
+          "args": {
+            "notice_id": "N03",
+            "reason_code": "ALREADY_HANDLED",
+            "note": "이미 지원 완료된 공고(2026-12-15)이므로 침묵",
+            "action": "SILENT"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "원장에 기록했다: SILENT/ALREADY_HANDLED — 이미 지원 완료된 공고(2026-12-15)이므로 침묵",
+      "name": "write_decision"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "name": "gatekeeper"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "notice_id": "N16",
+  "title": "[샘플] 2027 공공데이터·AI 활용 아이디어 공모전",
+  "organization": "한국지능정보사회진흥원(NIA)",
+  "url": "https://www.nia.or.kr/ (샘플 — 실제 공고 아님)",
+  "canonical_key": "nia:2027-public-data-ai-idea",
+  "category": "competition",
+  "deadline": "2027-01-08T18:00:00+09:00",
+  "collected_at": "2026-12-18",
+  "source_type": "synthetic_sample",
+  "eligibility": {
+    "team_size_max": 5,
+    "clauses": [
+      "개인 또는 5인 이하 팀"
+    ]
+  },
+  "requirements": [
+    "참가신청서",
+    "아이디어 기획서",
+    "포트폴리오"
+  ],
+  "requirements_verified": true,
+  "body_excerpt": "공공데이터와 생성형 AI를 결합한 서비스 아이디어 공모. 시상금 별도.",
+  "raw_text": "공공데이터와 생성형 AI를 결합한 서비스 아이디어 공모. 시상금 별도.",
+  "contact": "",
+  "version": 1,
+  "revision_note": ""
+}

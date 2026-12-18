@@ -1,0 +1,29 @@
+{
+  "notice_id": "N06",
+  "title": "[샘플] 2027 마포구 청년 디지털 일자리 사업 참여자 모집",
+  "organization": "마포구청 일자리경제과",
+  "url": "https://www.mapo.go.kr/ (샘플 — 실제 공고 아님)",
+  "canonical_key": "mapo:2027-youth-digital-jobs",
+  "category": "employment",
+  "deadline": "2026-12-31T18:00:00+09:00",
+  "collected_at": "2026-12-18",
+  "source_type": "synthetic_sample",
+  "eligibility": {
+    "age_min": 19,
+    "age_max": 39,
+    "employment_status": [
+      "미취업자"
+    ]
+  },
+  "requirements": [
+    "참여신청서",
+    "이력서",
+    "포트폴리오"
+  ],
+  "requirements_verified": true,
+  "body_excerpt": "디지털 직무 6개월 계약직. 마감이 2026-12-19에서 12-31로 연장되고 제출서류가 4종에서 3종으로 줄었다(변경 공고).",
+  "raw_text": "디지털 직무 6개월 계약직. 마감이 2026-12-19에서 12-31로 연장되고 제출서류가 4종에서 3종으로 줄었다(변경 공고).",
+  "contact": "02-3153-8000",
+  "version": 2,
+  "revision_note": "마감 연장(12-19 → 12-31) 및 제출서류 축소(4종 → 3종)"
+}

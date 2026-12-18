@@ -1,0 +1,8 @@
+[
+  {
+    "notice_id": "N01",
+    "expected": "ACT/ACT",
+    "recorded": "CARD/ACT",
+    "match": true
+  }
+]

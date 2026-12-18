@@ -1,0 +1,12 @@
+{
+  "event_id": "E09",
+  "type": "notice_arrived",
+  "notice_id": "N08",
+  "requested_action": "apply",
+  "received_at": "2026-12-18T11:02+09:00",
+  "approval": {
+    "mode": "approve",
+    "reason": "초안 확인함, 보내도 된다"
+  },
+  "note": "국회예산정책처 — 초안 확인 후 발송 승인"
+}

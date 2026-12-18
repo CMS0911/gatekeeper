@@ -1,0 +1,129 @@
+{
+  "event": "E07",
+  "messages": [
+    {
+      "role": "human",
+      "content": "[이벤트] 공고 변경 도착 (2026-12-18T10:35+09:00)\n공고 ID: N06\n변경 내용: 마감 연장(12-19 → 12-31) 및 제출서류 축소(4종 → 3종)\n이전에 이 공고를 어떻게 처리했는지 이력에서 확인하고, 다시 판정해라. 달라진 것이 있으면 카드에 무엇이 바뀌었는지 적어라."
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "get_decision_history",
+          "args": {
+            "canonical_key": "N06"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "이력 없음 — 처음 보는 공고다.",
+      "name": "get_decision_history"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "run_gate",
+          "args": {
+            "notice_id": "N06"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "{\n  \"notice_id\": \"N06\",\n  \"canonical_key\": \"mapo:2027-youth-digital-jobs\",\n  \"content_hash\": \"31b7654859674883\",\n  \"action\": \"ACT\",\n  \"reason_code\": \"ACT\",\n  \"summary\": \"지금 판단이 필요한 공고 — 카드 생성 (D-13, 준비 3일)\",\n  \"gates\": [\n    {\n      \"gate\": \"G1_중복\",\n      \"passed\": true,\n      \"reason\": \"처음 보는 내용 지문\",\n      \"evidence\": [\n        \"hash 31b7654859674883\"\n      ]\n    },\n    {\n      \"gate\": \"G2_상태\",\n      \"passed\": true,\n      \"reason\": \"미처리 건\",\n      \"evidence\": []\n    },\n    {\n      \"gate\": \"G3_마감\",\n      \"passed\": true,\n      \"reason\": \"마감 D-13\",\n      \"evidence\": [\n        \"마감 2026-12-31 18:00\"\n      ]\n    },\n    {\n      \"gate\": \"G4_자격\",\n      \"passed\": true,\n      \"reason\": \"자격 조항 충족\",\n      \"evidence\": [\n        \"연령: 만 39세 이하 (신청자 38세)\",\n        \"신분: 미취업자\"\n      ]\n    },\n    {\n      \"gate\": \"G5_여유\",\n      \"passed\": true,\n      \"reason\": \"준비 3일 / 남은 사용 가능일 12일\",\n      \"evidence\": [\n        \"제출서류 3종 → 작성 부담 2.5일 → 준비 3일 필요\"\n      ]\n    },\n    {\n      \"gate\": \"G6_정합\",\n      \"passed\": true,\n      \"reason\": \"목표 'employment'와 일치(employment)\",\n      \"evidence\": [\n        \"우선 분야: employment, competition\"\n      ]\n    }\n  ],\n  \"evidence\": [\n    \"연령: 만 39세 이하 (신청자 38세)\",\n    \"신분: 미취업자\"\n  ],\n  \"metrics\": {\n    \"days_left\": 13,\n    \"required_prep_days\": 3,\n    \"prep_basis\": [\n      \"제출서류 3종 → 작성 부담 2.5일 → 준비 3일 필요\"\n    ],\n    \"usable_days\": 12,\n    \"feasible_start\": \"2026-12-18\"\n  },\n  \"delta\": [\n    {\n      \"field\": \"마감\",\n      \"before\": \"2026-12-19T18:00:00+09:00\",\n      \"after\": \"2026-12-31T18:00:00+09:00\"\n    },\n    {\n      \"field\": \"제출서류\",\n      \"before\": \"참여신청서, 이력서, 사업계획서, 포트폴리오\",\n      \"after\": \"참여신청서, 이력서, 포트폴리오\"\n    },\n    {\n      \"field\": \"이전 판정\",\n      \"before\": \"TOO_LATE\",\n      \"after\": \"재판정\"\n    }\n  ],\n  \"needs_check\": []\n}",
+      "name": "run_gate"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "write_decision",
+          "args": {
+            "reason_code": "ACT",
+            "note": "마감 연장(12-19 → 12-31) 및 제출서류 축소(4종 → 3종) 변경 반영. 이전 TOO_LATE 판정에서 ACT로 재판정됨.",
+            "notice_id": "N06",
+            "action": "ACT"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "원장에 기록했다: ACT/ACT — 마감 연장(12-19 → 12-31) 및 제출서류 축소(4종 → 3종) 변경 반영. 이전 TOO_LATE 판정에서 ACT로 재판정됨.",
+      "name": "write_decision"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "load_notice",
+          "args": {
+            "notice_id": "N06"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "{\n  \"notice_id\": \"N06\",\n  \"title\": \"[샘플] 2027 마포구 청년 디지털 일자리 사업 참여자 모집\",\n  \"organization\": \"마포구청 일자리경제과\",\n  \"url\": \"https://www.mapo.go.kr/ (샘플 — 실제 공고 아님)\",\n  \"category\": \"employment\",\n  \"source_type\": \"synthetic_sample\",\n  \"deadline\": \"2026-12-31T18:00:00+09:00\",\n  \"collected_at\": \"2026-12-18\",\n  \"requirements\": [\n    \"참여신청서\",\n    \"이력서\",\n    \"포트폴리오\"\n  ],\n  \"requirements_verified\": true,\n  \"eligibility\": {\n    \"age_max\": 39,\n    \"age_min\": 19,\n    \"business_registered_required\": null,\n    \"employment_status\": [\n      \"미취업자\"\n    ],\n    \"region\": null,\n    \"team_size_max\": null,\n    \"career_min_years\": null,\n    \"student_only\": null,\n    \"clauses\": [],\n    \"verification_needed\": []\n  },\n  \"contact\": \"02-3153-8000\",\n  \"revision_note\": \"마감 연장(12-19 → 12-31) 및 제출서류 축소(4종 → 3종)\",\n  \"body_excerpt\": \"디지털 직무 6개월 계약직. 마감이 2026-12-19에서 12-31로 연장되고 제출서류가 4종에서 3종으로 줄었다(변경 공고).\",\n  \"raw_text\": \"디지털 직무 6개월 계약직. 마감이 2026-12-19에서 12-31로 연장되고 제출서류가 4종에서 3종으로 줄었다(변경 공고).\"\n}",
+      "name": "load_notice"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "write_card",
+          "args": {
+            "content": "- 결론: ACT (재판정: 마감 연장 및 서류 축소로 지원 가능)\n- 변경 내용:\n  - 마감일: 2026-12-19 → 2026-12-31 (D-13)\n  - 제출서류: 4종(참여신청서, 이력서, 사업계획서, 포트폴리오) → 3종(참여신청서, 이력서, 포트폴리오). 사업계획서 제외됨.\n- 근거 조항: 마포구 청년 디지털 일자리 참여자 모집 공고 (만 39세 이하 미취업자)\n- 오늘 할 일:\n  1. 참여신청서 초안 작성\n  2. 이력서 디지털 직무 중심 정비\n  3. 기존 포트폴리오 파일 첨부 확인",
+            "notice_id": "N06",
+            "kind": "판단카드"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "저장했다: cards/N06_verdict.md",
+      "name": "write_card"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "write_card",
+          "args": {
+            "kind": "체크리스트",
+            "notice_id": "N06",
+            "content": "- 오늘: 참여신청서 항목 확인 및 작성 시작\n- D-3 (12-28): 이력서 및 포트폴리오 최종 점검\n- D-1 (12-30): 서류 최종 검토 및 PDF 변환\n- 마감일 (12-31): 온라인 접수 및 제출 완료"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "저장했다: cards/N06_checklist.md",
+      "name": "write_card"
+    },
+    {
+      "role": "ai",
+      "content": "- 결론: ACT (재판정: 마감 연장 및 서류 축소로 지원 가능)\n- 변경 내용:\n  - 마감일: 2026-12-19 → 2026-12-31 (D-13)\n  - 제출서류: 4종(참여신청서, 이력서, 사업계획서, 포트폴리오) → 3종(참여신청서, 이력서, 포트폴리오). 사업계획서 제외됨.\n- 근거 조항: 마포구 청년 디지털 일자리 참여자 모집 공고 (만 39세 이하 미취업자)\n- 오늘 할 일:\n  1. 참여신청서 초안 작성\n  2. 이력서 디지털 직무 중심 정비\n  3. 기존 포트폴리오 파일 첨부 확인",
+      "name": "gatekeeper"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "notice_id": "N13",
+  "title": "국가인권위원회 임기제공무원(군인권, 운전) 경력경쟁채용시험 공고",
+  "organization": "국가인권위원회",
+  "url": "https://gongwork.com/kind/%EC%9E%84%EA%B8%B0%EC%A0%9C/%EC%84%9C%EC%9A%B8/",
+  "canonical_key": "nhrck:2026-fixed-term",
+  "category": "employment",
+  "deadline": "2026-12-28T18:00:00+09:00",
+  "collected_at": "2026-12-18",
+  "source_type": "public_notice",
+  "eligibility": {
+    "verification_needed": [
+      "군인권 분야 전공·경력 요건 원문 확인"
+    ]
+  },
+  "requirements": [
+    "응시원서",
+    "이력서",
+    "자기소개서",
+    "경력증명서"
+  ],
+  "requirements_verified": false,
+  "body_excerpt": "국가인권위원회 임기제 2명(군인권, 운전). 마감 2026-12-28.",
+  "raw_text": "국가인권위원회 임기제 2명(군인권, 운전). 마감 2026-12-28.",
+  "contact": "",
+  "version": 1,
+  "revision_note": ""
+}

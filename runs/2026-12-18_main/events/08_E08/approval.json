@@ -1,0 +1,34 @@
+{
+  "requested": true,
+  "payload": {
+    "action_requests": [
+      {
+        "name": "send_application",
+        "args": {
+          "channel": "portal",
+          "notice_id": "N07",
+          "recipient": "서울특별시 인재채용과"
+        },
+        "description": "Tool execution requires approval\n\nTool: send_application\nArgs: {'channel': 'portal', 'notice_id': 'N07', 'recipient': '서울특별시 인재채용과'}"
+      }
+    ],
+    "review_configs": [
+      {
+        "action_name": "send_application",
+        "allowed_decisions": [
+          "approve",
+          "edit",
+          "reject",
+          "respond"
+        ]
+      }
+    ]
+  },
+  "mode": "reject",
+  "reason": "직무수행계획서 초안을 먼저 보고 결정하겠다",
+  "decision": {
+    "type": "reject",
+    "message": "직무수행계획서 초안을 먼저 보고 결정하겠다"
+  },
+  "outbox_after": 0
+}

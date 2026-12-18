@@ -1,0 +1,111 @@
+{
+  "event": "E01",
+  "messages": [
+    {
+      "role": "human",
+      "content": "[이벤트] 새 공고 도착 (2026-12-18T09:55+09:00)\n공고 ID: N01\n제목: [샘플] 2027 송파구 청년 창업스쿨 1기 참여자 모집 / 송파구청 일자리정책과\n요청: 판단만\n먼저 run_gate로 판정하고, 판정에 따라 행동해라."
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "run_gate",
+          "args": {
+            "notice_id": "N01"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "{\n  \"notice_id\": \"N01\",\n  \"canonical_key\": \"songpa:2027-youth-startup-school\",\n  \"content_hash\": \"a3932d1c1c1449ff\",\n  \"action\": \"ACT\",\n  \"reason_code\": \"ACT\",\n  \"summary\": \"지금 판단이 필요한 공고 — 카드 생성 (D-12, 준비 3일)\",\n  \"gates\": [\n    {\n      \"gate\": \"G1_중복\",\n      \"passed\": true,\n      \"reason\": \"처음 보는 내용 지문\",\n      \"evidence\": [\n        \"hash a3932d1c1c1449ff\"\n      ]\n    },\n    {\n      \"gate\": \"G2_상태\",\n      \"passed\": true,\n      \"reason\": \"미처리 건\",\n      \"evidence\": []\n    },\n    {\n      \"gate\": \"G3_마감\",\n      \"passed\": true,\n      \"reason\": \"마감 D-12\",\n      \"evidence\": [\n        \"마감 2026-12-30 18:00\"\n      ]\n    },\n    {\n      \"gate\": \"G4_자격\",\n      \"passed\": true,\n      \"reason\": \"자격 조항 충족\",\n      \"evidence\": [\n        \"연령: 만 39세 이하 (신청자 38세)\",\n        \"사업자등록: 미보유자 대상\",\n        \"지역: 서울/송파\",\n        \"서울시 거주 만 39세 이하 예비창업자\",\n        \"사업자등록 없는 자\"\n      ]\n    },\n    {\n      \"gate\": \"G5_여유\",\n      \"passed\": true,\n      \"reason\": \"준비 3일 / 남은 사용 가능일 11일\",\n      \"evidence\": [\n        \"제출서류 2종 → 작성 부담 2.5일 → 준비 3일 필요\",\n        \"작성 부담 큰 서류: 사업계획서\"\n      ]\n    },\n    {\n      \"gate\": \"G6_정합\",\n      \"passed\": true,\n      \"reason\": \"목표 'startup_funding'와 일치(startup_funding)\",\n      \"evidence\": [\n        \"우선 분야: startup_funding, competition\"\n      ]\n    }\n  ],\n  \"evidence\": [\n    \"연령: 만 39세 이하 (신청자 38세)\",\n    \"사업자등록: 미보유자 대상\",\n    \"지역: 서울/송파\",\n    \"서울시 거주 만 39세 이하 예비창업자\",\n    \"사업자등록 없는 자\"\n  ],\n  \"metrics\": {\n    \"days_left\": 12,\n    \"required_prep_days\": 3,\n    \"prep_basis\": [\n      \"제출서류 2종 → 작성 부담 2.5일 → 준비 3일 필요\",\n      \"작성 부담 큰 서류: 사업계획서\"\n    ],\n    \"usable_days\": 11,\n    \"feasible_start\": \"2026-12-18\"\n  },\n  \"delta\": [],\n  \"needs_check\": []\n}",
+      "name": "run_gate"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "load_notice",
+          "args": {
+            "notice_id": "N01"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "{\n  \"notice_id\": \"N01\",\n  \"title\": \"[샘플] 2027 송파구 청년 창업스쿨 1기 참여자 모집\",\n  \"organization\": \"송파구청 일자리정책과\",\n  \"url\": \"https://www.songpa.go.kr/ (샘플 — 실제 공고 아님)\",\n  \"category\": \"startup_funding\",\n  \"source_type\": \"synthetic_sample\",\n  \"deadline\": \"2026-12-30T18:00:00+09:00\",\n  \"collected_at\": \"2026-12-18\",\n  \"requirements\": [\n    \"참가신청서\",\n    \"사업계획서\"\n  ],\n  \"requirements_verified\": true,\n  \"eligibility\": {\n    \"age_max\": 39,\n    \"age_min\": null,\n    \"business_registered_required\": false,\n    \"employment_status\": null,\n    \"region\": [\n      \"서울\",\n      \"송파\"\n    ],\n    \"team_size_max\": null,\n    \"career_min_years\": null,\n    \"student_only\": null,\n    \"clauses\": [\n      \"서울시 거주 만 39세 이하 예비창업자\",\n      \"사업자등록 없는 자\"\n    ],\n    \"verification_needed\": []\n  },\n  \"contact\": \"02-2147-2000\",\n  \"revision_note\": \"\",\n  \"body_excerpt\": \"창업 교육 8주 + 멘토링. 예비창업자 대상, 사업자등록 보유자는 신청 불가.\",\n  \"raw_text\": \"창업 교육 8주 + 멘토링. 예비창업자 대상, 사업자등록 보유자는 신청 불가.\"\n}",
+      "name": "load_notice"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "write_decision",
+          "args": {
+            "notice_id": "N01",
+            "action": "ACT",
+            "note": "[관문 통과] 송파구 청년 창업스쿨 1기 (G1~G6 통과, 마감 D-12)",
+            "reason_code": "ACT"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "원장에 기록했다: ACT/ACT — [관문 통과] 송파구 청년 창업스쿨 1기 (G1~G6 통과, 마감 D-12)",
+      "name": "write_decision"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "write_card",
+          "args": {
+            "kind": "판단카드",
+            "content": "[판단카드] 2027 송파구 청년 창업스쿨 1기 참여자 모집\n- 결론: ACT (지원 추천, 마감 D-12)\n- 근거 조항: \n  - 서울시 거주 만 39세 이하 예비창업자 (대상자 만 38세, 미등록)\n  - 사업자등록 미보유자 요건 충족\n- 오늘 할 일:\n  1. 참가신청서 양식 다운로드 및 기본 정보 입력\n  2. 아이템 개요 및 사업계획서 목차 초안 작성 시작\n  3. 제출서류(참가신청서, 사업계획서) 작성 일정 3일 배정 확정",
+            "notice_id": "N01"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "저장했다: cards/N01_verdict.md",
+      "name": "write_card"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "write_card",
+          "args": {
+            "content": "[체크리스트] 2027 송파구 청년 창업스쿨 1기\n- 오늘: 참가신청서 양식 확인, 사업계획서 목차 구성\n- D-3 (12월 23일): 사업계획서 본문 작성 완료 및 검토\n- D-1 (12월 29일): 최종 서류 PDF 변환 및 정합성 검토\n- 마감일 (12월 30일 18:00): 온라인 접수 완료\n- 소요 산정: 서류 2종, 준비 3일 소요 (여유 기간 충분)",
+            "notice_id": "N01",
+            "kind": "체크리스트"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "저장했다: cards/N01_checklist.md",
+      "name": "write_card"
+    },
+    {
+      "role": "ai",
+      "content": "[판단카드] 2027 송파구 청년 창업스쿨 1기 참여자 모집\n- 결론: ACT (지원 추천, 마감 D-12)\n- 근거 조항: \n  - 서울시 거주 만 39세 이하 예비창업자 (대상자 만 38세, 미등록)\n  - 사업자등록 미보유자 요건 충족\n- 오늘 할 일:\n  1. 참가신청서 양식 다운로드 및 기본 정보 입력\n  2. 아이템 개요 및 사업계획서 목차 초안 작성 시작\n  3. 제출서류(참가신청서, 사업계획서) 작성 일정 3일 배정 확정",
+      "name": "gatekeeper"
+    }
+  ]
+}

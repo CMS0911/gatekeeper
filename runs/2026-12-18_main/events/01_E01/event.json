@@ -1,0 +1,12 @@
+{
+  "event_id": "E01",
+  "type": "notice_arrived",
+  "notice_id": "N01",
+  "received_at": "2026-12-18T09:55+09:00",
+  "requested_action": "decide",
+  "approval": {},
+  "notice_ids": [],
+  "batch_id": null,
+  "previous_content_hash": null,
+  "note": "창업지원 공고 신규 도착 — 현재 목표(취업)와 다른 분야"
+}

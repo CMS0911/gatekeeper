@@ -1,0 +1,18 @@
+{
+  "event_id": "E10",
+  "type": "daily_batch",
+  "notice_id": null,
+  "received_at": "2026-12-18T18:00+09:00",
+  "requested_action": "decide",
+  "approval": {},
+  "notice_ids": [
+    "N11",
+    "N12",
+    "N13",
+    "N16",
+    "N17"
+  ],
+  "batch_id": "batch-2026-12-18",
+  "previous_content_hash": null,
+  "note": "오늘 도착분 5건 묶음 판정 — 하루 상한 3건"
+}

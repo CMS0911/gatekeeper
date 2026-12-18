@@ -1,0 +1,82 @@
+{
+  "event": "E07",
+  "messages": [
+    {
+      "role": "human",
+      "content": "[이벤트] 공고 변경 도착 (2026-12-18T10:35+09:00)\n공고 ID: N06\n변경 내용: 마감 연장(12-19 → 12-31) 및 제출서류 축소(4종 → 3종)\n이전에 이 공고를 어떻게 처리했는지 이력에서 확인하고, 다시 판정해라. 달라진 것이 있으면 카드에 무엇이 바뀌었는지 적어라."
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "get_decision_history",
+          "args": {
+            "canonical_key": "N06"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "이력 없음 — 처음 보는 공고다.",
+      "name": "get_decision_history"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "load_notice",
+          "args": {
+            "notice_id": "N06"
+          }
+        },
+        {
+          "name": "run_gate",
+          "args": {
+            "notice_id": "N06"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "{\n  \"notice_id\": \"N06\",\n  \"title\": \"[샘플] 2027 마포구 청년 디지털 일자리 사업 참여자 모집\",\n  \"organization\": \"마포구청 일자리경제과\",\n  \"url\": \"https://www.mapo.go.kr/ (샘플 — 실제 공고 아님)\",\n  \"category\": \"employment\",\n  \"source_type\": \"synthetic_sample\",\n  \"deadline\": \"2026-12-31T18:00:00+09:00\",\n  \"collected_at\": \"2026-12-18\",\n  \"requirements\": [\n    \"참여신청서\",\n    \"이력서\",\n    \"포트폴리오\"\n  ],\n  \"requirements_verified\": true,\n  \"eligibility\": {\n    \"age_max\": 39,\n    \"age_min\": 19,\n    \"business_registered_required\": null,\n    \"employment_status\": [\n      \"미취업자\"\n    ],\n    \"region\": null,\n    \"team_size_max\": null,\n    \"career_min_years\": null,\n    \"student_only\": null,\n    \"clauses\": [],\n    \"verification_needed\": []\n  },\n  \"contact\": \"02-3153-8000\",\n  \"revision_note\": \"마감 연장(12-19 → 12-31) 및 제출서류 축소(4종 → 3종)\",\n  \"body_excerpt\": \"디지털 직무 6개월 계약직. 마감이 2026-12-19에서 12-31로 연장되고 제출서류가 4종에서 3종으로 줄었다(변경 공고).\",\n  \"raw_text\": \"디지털 직무 6개월 계약직. 마감이 2026-12-19에서 12-31로 연장되고 제출서류가 4종에서 3종으로 줄었다(변경 공고).\"\n}",
+      "name": "load_notice"
+    },
+    {
+      "role": "tool",
+      "content": "{\n  \"notice_id\": \"N06\",\n  \"canonical_key\": \"mapo:2027-youth-digital-jobs\",\n  \"content_hash\": \"31b7654859674883\",\n  \"action\": \"SILENT\",\n  \"reason_code\": \"OUT_OF_SCOPE\",\n  \"summary\": \"현재 목표와 무관한 분야 — 말하지 않음\",\n  \"gates\": [\n    {\n      \"gate\": \"G1_중복\",\n      \"passed\": true,\n      \"reason\": \"처음 보는 내용 지문\",\n      \"evidence\": [\n        \"hash 31b7654859674883\"\n      ]\n    },\n    {\n      \"gate\": \"G2_상태\",\n      \"passed\": true,\n      \"reason\": \"미처리 건\",\n      \"evidence\": []\n    },\n    {\n      \"gate\": \"G3_마감\",\n      \"passed\": true,\n      \"reason\": \"마감 D-13\",\n      \"evidence\": [\n        \"마감 2026-12-31 18:00\"\n      ]\n    },\n    {\n      \"gate\": \"G4_자격\",\n      \"passed\": true,\n      \"reason\": \"자격 조항 충족\",\n      \"evidence\": [\n        \"연령: 만 39세 이하 (신청자 38세)\",\n        \"신분: 미취업자\"\n      ]\n    },\n    {\n      \"gate\": \"G5_여유\",\n      \"passed\": true,\n      \"reason\": \"준비 3일 / 남은 사용 가능일 12일\",\n      \"evidence\": [\n        \"제출서류 3종 → 작성 부담 2.5일 → 준비 3일 필요\"\n      ]\n    },\n    {\n      \"gate\": \"G6_정합\",\n      \"passed\": false,\n      \"reason\": \"현재 목표 'startup_funding'와 무관한 분야(employment)\",\n      \"evidence\": [\n        \"우선 분야: startup_funding, competition\"\n      ]\n    }\n  ],\n  \"evidence\": [\n    \"연령: 만 39세 이하 (신청자 38세)\",\n    \"신분: 미취업자\"\n  ],\n  \"metrics\": {\n    \"days_left\": 13,\n    \"required_prep_days\": 3,\n    \"prep_basis\": [\n      \"제출서류 3종 → 작성 부담 2.5일 → 준비 3일 필요\"\n    ],\n    \"usable_days\": 12,\n    \"feasible_start\": \"2026-12-18\"\n  },\n  \"delta\": [],\n  \"needs_check\": []\n}",
+      "name": "run_gate"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "write_decision",
+          "args": {
+            "action": "SILENT",
+            "note": "이전 이력 없음. 변경 공고 반영하여 재판정했으나 정합(G6) 미달(현재 목표 startup_funding와 무관한 employment 분야). 침묵 처리.",
+            "reason_code": "OUT_OF_SCOPE",
+            "notice_id": "N06"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "원장에 기록했다: SILENT/OUT_OF_SCOPE — 이전 이력 없음. 변경 공고 반영하여 재판정했으나 정합(G6) 미달(현재 목표 startup_funding와 무관한 employment 분야). 침묵 처리.",
+      "name": "write_decision"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "name": "gatekeeper"
+    }
+  ]
+}

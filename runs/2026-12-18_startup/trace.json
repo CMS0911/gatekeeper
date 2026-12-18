@@ -1,0 +1,1765 @@
+{
+  "run_id": "2026-12-18_startup",
+  "generated_at": "2026-12-18T10:30:14+09:00",
+  "profile": "/workspace/work/gatekeeper/data/profile_startup.json",
+  "goal": "startup_funding",
+  "dry_run": false,
+  "model": "google_genai:gemini-3.5-flash-lite",
+  "events": [
+    {
+      "event_id": "E01",
+      "type": "notice_arrived",
+      "verdicts": {
+        "N01": {
+          "notice_id": "N01",
+          "canonical_key": "songpa:2027-youth-startup-school",
+          "content_hash": "a3932d1c1c1449ff",
+          "action": "ACT",
+          "reason_code": "ACT",
+          "summary": "지금 판단이 필요한 공고 — 카드 생성 (D-12, 준비 3일)",
+          "gates": [
+            {
+              "gate": "G1_중복",
+              "passed": true,
+              "reason": "처음 보는 내용 지문",
+              "evidence": [
+                "hash a3932d1c1c1449ff"
+              ]
+            },
+            {
+              "gate": "G2_상태",
+              "passed": true,
+              "reason": "미처리 건",
+              "evidence": []
+            },
+            {
+              "gate": "G3_마감",
+              "passed": true,
+              "reason": "마감 D-12",
+              "evidence": [
+                "마감 2026-12-30 18:00"
+              ]
+            },
+            {
+              "gate": "G4_자격",
+              "passed": true,
+              "reason": "자격 조항 충족",
+              "evidence": [
+                "연령: 만 39세 이하 (신청자 38세)",
+                "사업자등록: 미보유자 대상",
+                "지역: 서울/송파",
+                "서울시 거주 만 39세 이하 예비창업자",
+                "사업자등록 없는 자"
+              ]
+            },
+            {
+              "gate": "G5_여유",
+              "passed": true,
+              "reason": "준비 3일 / 남은 사용 가능일 11일",
+              "evidence": [
+                "제출서류 2종 → 작성 부담 2.5일 → 준비 3일 필요",
+                "작성 부담 큰 서류: 사업계획서"
+              ]
+            },
+            {
+              "gate": "G6_정합",
+              "passed": true,
+              "reason": "목표 'startup_funding'와 일치(startup_funding)",
+              "evidence": [
+                "우선 분야: startup_funding, competition"
+              ]
+            }
+          ],
+          "evidence": [
+            "연령: 만 39세 이하 (신청자 38세)",
+            "사업자등록: 미보유자 대상",
+            "지역: 서울/송파",
+            "서울시 거주 만 39세 이하 예비창업자",
+            "사업자등록 없는 자"
+          ],
+          "metrics": {
+            "days_left": 12,
+            "required_prep_days": 3,
+            "prep_basis": [
+              "제출서류 2종 → 작성 부담 2.5일 → 준비 3일 필요",
+              "작성 부담 큰 서류: 사업계획서"
+            ],
+            "usable_days": 11,
+            "feasible_start": "2026-12-18"
+          },
+          "delta": [],
+          "needs_check": []
+        }
+      },
+      "recorded": {
+        "N01": {
+          "ts": "2026-12-18T10:28:01+09:00",
+          "run_id": "2026-12-18_startup",
+          "event_id": "E01",
+          "notice_id": "N01",
+          "canonical_key": "songpa:2027-youth-startup-school",
+          "content_hash": "a3932d1c1c1449ff",
+          "status": "CARD",
+          "reason_code": "ACT",
+          "summary": "[관문 통과] 송파구 청년 창업스쿨 1기 (G1~G6 통과, 마감 D-12)",
+          "deadline": "2026-12-30T18:00:00+09:00",
+          "requirements": [
+            "참가신청서",
+            "사업계획서"
+          ]
+        }
+      },
+      "approval": {
+        "requested": false
+      },
+      "verify": [
+        {
+          "notice_id": "N01",
+          "expected": "ACT/ACT",
+          "recorded": "CARD/ACT",
+          "match": true
+        }
+      ],
+      "cards": {
+        "N01": [
+          "cards/N01_verdict.md",
+          "cards/N01_checklist.md"
+        ]
+      },
+      "cards_written": [
+        "cards/N01_verdict.md",
+        "cards/N01_checklist.md"
+      ],
+      "elapsed_sec": 47.0,
+      "tool_calls": 5
+    },
+    {
+      "event_id": "E02",
+      "type": "notice_arrived",
+      "verdicts": {
+        "N02": {
+          "notice_id": "N02",
+          "canonical_key": "assembly:2026-records-ai-da",
+          "content_hash": "1646b43a6e656332",
+          "action": "NOT_RECOMMENDED",
+          "reason_code": "TOO_LATE",
+          "summary": "준비 기간 부족 — 이번 회차는 추천하지 않음",
+          "gates": [
+            {
+              "gate": "G1_중복",
+              "passed": true,
+              "reason": "처음 보는 내용 지문",
+              "evidence": [
+                "hash 1646b43a6e656332"
+              ]
+            },
+            {
+              "gate": "G2_상태",
+              "passed": true,
+              "reason": "미처리 건",
+              "evidence": []
+            },
+            {
+              "gate": "G3_마감",
+              "passed": true,
+              "reason": "마감 D-3",
+              "evidence": [
+                "마감 2026-12-21 18:00"
+              ]
+            },
+            {
+              "gate": "G4_자격",
+              "passed": true,
+              "reason": "자격 조항 충족 (확인 필요 2건)",
+              "evidence": []
+            },
+            {
+              "gate": "G5_여유",
+              "passed": false,
+              "reason": "준비 소요 3일 > 손댈 수 있는 날 2일",
+              "evidence": [
+                "제출서류 4종 → 작성 부담 3일 → 준비 3일 필요",
+                "일정상 가능한 날: 2026-12-18, 2026-12-20"
+              ]
+            }
+          ],
+          "evidence": [],
+          "metrics": {
+            "days_left": 3,
+            "required_prep_days": 3,
+            "prep_basis": [
+              "제출서류 4종 → 작성 부담 3일 → 준비 3일 필요"
+            ],
+            "usable_days": 2,
+            "feasible_start": "2026-12-18"
+          },
+          "delta": [],
+          "needs_check": []
+        }
+      },
+      "recorded": {
+        "N02": {
+          "ts": "2026-12-18T10:28:47+09:00",
+          "run_id": "2026-12-18_startup",
+          "event_id": "E02",
+          "notice_id": "N02",
+          "canonical_key": "assembly:2026-records-ai-da",
+          "content_hash": "1646b43a6e656332",
+          "status": "CARD",
+          "reason_code": "TOO_LATE",
+          "summary": "G5_여유 판문 탈락: 준비 소요 3일 > 손댈 수 있는 날 2일 (마감 2026-12-21, 가용일 18일·20일)",
+          "deadline": "2026-12-21T18:00:00+09:00",
+          "requirements": [
+            "응시원서",
+            "이력서",
+            "자기소개서",
+            "경력증명서"
+          ]
+        }
+      },
+      "approval": {
+        "requested": false
+      },
+      "verify": [
+        {
+          "notice_id": "N02",
+          "expected": "NOT_RECOMMENDED/TOO_LATE",
+          "recorded": "CARD/TOO_LATE",
+          "match": true
+        }
+      ],
+      "cards": {
+        "N02": [
+          "cards/N02_verdict.md"
+        ]
+      },
+      "cards_written": [
+        "cards/N02_verdict.md"
+      ],
+      "elapsed_sec": 7.7,
+      "tool_calls": 4
+    },
+    {
+      "event_id": "E03",
+      "type": "notice_arrived",
+      "verdicts": {
+        "N02": {
+          "notice_id": "N02",
+          "canonical_key": "assembly:2026-records-ai-da",
+          "content_hash": "1646b43a6e656332",
+          "action": "SILENT",
+          "reason_code": "DUPLICATE",
+          "summary": "같은 공고가 이미 처리된 내용과 동일 — 말하지 않음",
+          "gates": [
+            {
+              "gate": "G1_중복",
+              "passed": false,
+              "reason": "같은 내용이 이미 처리됨 (2026-12-18, TOO_LATE)",
+              "evidence": [
+                "원장: N02 / 1646b43a6e656332"
+              ]
+            }
+          ],
+          "evidence": [],
+          "metrics": {},
+          "delta": [],
+          "needs_check": []
+        }
+      },
+      "recorded": {
+        "N02": {
+          "ts": "2026-12-18T10:28:56+09:00",
+          "run_id": "2026-12-18_startup",
+          "event_id": "E03",
+          "notice_id": "N02",
+          "canonical_key": "assembly:2026-records-ai-da",
+          "content_hash": "1646b43a6e656332",
+          "status": "SILENT",
+          "reason_code": "DUPLICATE",
+          "summary": "동일 공고가 이미 처리된 이력이 있어 침묵합니다.",
+          "deadline": "2026-12-21T18:00:00+09:00",
+          "requirements": [
+            "응시원서",
+            "이력서",
+            "자기소개서",
+            "경력증명서"
+          ]
+        }
+      },
+      "approval": {
+        "requested": false
+      },
+      "verify": [
+        {
+          "notice_id": "N02",
+          "expected": "SILENT/DUPLICATE",
+          "recorded": "SILENT/DUPLICATE",
+          "match": true
+        }
+      ],
+      "cards": {
+        "N02": [
+          "cards/N02_verdict.md"
+        ]
+      },
+      "cards_written": [],
+      "elapsed_sec": 3.7,
+      "tool_calls": 2
+    },
+    {
+      "event_id": "E04",
+      "type": "notice_arrived",
+      "verdicts": {
+        "N03": {
+          "notice_id": "N03",
+          "canonical_key": "moel:2027-youth-experience",
+          "content_hash": "b7fcb6bc69c12b2a",
+          "action": "SILENT",
+          "reason_code": "ALREADY_HANDLED",
+          "summary": "이미 지원·정리한 공고 — 말하지 않음",
+          "gates": [
+            {
+              "gate": "G1_중복",
+              "passed": true,
+              "reason": "처음 보는 내용 지문",
+              "evidence": [
+                "hash b7fcb6bc69c12b2a"
+              ]
+            },
+            {
+              "gate": "G2_상태",
+              "passed": false,
+              "reason": "이미 처리 완료 (APPLIED, 2026-12-15)",
+              "evidence": [
+                "원장: 데모 시드 — 2027 청년 일경험 지원사업에 이미 지원 완료"
+              ]
+            }
+          ],
+          "evidence": [],
+          "metrics": {},
+          "delta": [],
+          "needs_check": []
+        }
+      },
+      "recorded": {
+        "N03": {
+          "ts": "2026-12-18T10:29:16+09:00",
+          "run_id": "2026-12-18_startup",
+          "event_id": "E04",
+          "notice_id": "N03",
+          "canonical_key": "moel:2027-youth-experience",
+          "content_hash": "b7fcb6bc69c12b2a",
+          "status": "SILENT",
+          "reason_code": "ALREADY_HANDLED",
+          "summary": "이미 지원 완료된 공고(2026-12-15)이므로 침묵",
+          "deadline": "2026-12-31T18:00:00+09:00",
+          "requirements": [
+            "참여신청서",
+            "자기소개서",
+            "주민등록초본"
+          ]
+        }
+      },
+      "approval": {
+        "requested": false
+      },
+      "verify": [
+        {
+          "notice_id": "N03",
+          "expected": "SILENT/ALREADY_HANDLED",
+          "recorded": "SILENT/ALREADY_HANDLED",
+          "match": true
+        }
+      ],
+      "cards": {},
+      "cards_written": [],
+      "elapsed_sec": 26.1,
+      "tool_calls": 2
+    },
+    {
+      "event_id": "E05",
+      "type": "notice_arrived",
+      "verdicts": {
+        "N04": {
+          "notice_id": "N04",
+          "canonical_key": "seongbuk:2026-council-admin",
+          "content_hash": "9ebf99dde43373c7",
+          "action": "SILENT",
+          "reason_code": "EXPIRED",
+          "summary": "마감이 지난 공고 — 기록만 남김",
+          "gates": [
+            {
+              "gate": "G1_중복",
+              "passed": true,
+              "reason": "처음 보는 내용 지문",
+              "evidence": [
+                "hash 9ebf99dde43373c7"
+              ]
+            },
+            {
+              "gate": "G2_상태",
+              "passed": true,
+              "reason": "미처리 건",
+              "evidence": []
+            },
+            {
+              "gate": "G3_마감",
+              "passed": false,
+              "reason": "마감 경과 (2026-12-14)",
+              "evidence": [
+                "기준일 2026-12-18"
+              ]
+            }
+          ],
+          "evidence": [],
+          "metrics": {},
+          "delta": [],
+          "needs_check": []
+        }
+      },
+      "recorded": {
+        "N04": {
+          "ts": "2026-12-18T10:29:30+09:00",
+          "run_id": "2026-12-18_startup",
+          "event_id": "E05",
+          "notice_id": "N04",
+          "canonical_key": "seongbuk:2026-council-admin",
+          "content_hash": "9ebf99dde43373c7",
+          "status": "SILENT",
+          "reason_code": "EXPIRED",
+          "summary": "마감일 경과 (2026-12-14)로 인한 침묵",
+          "deadline": "2026-12-14T23:59:00+09:00",
+          "requirements": [
+            "응시원서",
+            "이력서",
+            "자기소개서"
+          ]
+        }
+      },
+      "approval": {
+        "requested": false
+      },
+      "verify": [
+        {
+          "notice_id": "N04",
+          "expected": "SILENT/EXPIRED",
+          "recorded": "SILENT/EXPIRED",
+          "match": true
+        }
+      ],
+      "cards": {},
+      "cards_written": [],
+      "elapsed_sec": 8.6,
+      "tool_calls": 2
+    },
+    {
+      "event_id": "E06",
+      "type": "notice_arrived",
+      "verdicts": {
+        "N05": {
+          "notice_id": "N05",
+          "canonical_key": "kosmes:2027-youth-academy",
+          "content_hash": "ad939cbcbb183fcf",
+          "action": "NOT_RECOMMENDED",
+          "reason_code": "INELIGIBLE",
+          "summary": "자격 조항 불충족 — 추천하지 않음",
+          "gates": [
+            {
+              "gate": "G1_중복",
+              "passed": true,
+              "reason": "처음 보는 내용 지문",
+              "evidence": [
+                "hash ad939cbcbb183fcf"
+              ]
+            },
+            {
+              "gate": "G2_상태",
+              "passed": true,
+              "reason": "미처리 건",
+              "evidence": []
+            },
+            {
+              "gate": "G3_마감",
+              "passed": true,
+              "reason": "마감 D-13",
+              "evidence": [
+                "마감 2026-12-31 18:00"
+              ]
+            },
+            {
+              "gate": "G4_자격",
+              "passed": false,
+              "reason": "연령 초과 — 공고 만 34세 이하, 신청자 만 38세",
+              "evidence": [
+                "연령 초과 — 공고 만 34세 이하, 신청자 만 38세"
+              ]
+            }
+          ],
+          "evidence": [
+            "연령: 만 34세 이하 (신청자 38세)",
+            "사업자등록: 미보유자 대상",
+            "만 34세 이하 예비창업자",
+            "사업자등록 3년 미만"
+          ],
+          "metrics": {
+            "days_left": 13
+          },
+          "delta": [],
+          "needs_check": []
+        }
+      },
+      "recorded": {
+        "N05": {
+          "ts": "2026-12-18T10:29:41+09:00",
+          "run_id": "2026-12-18_startup",
+          "event_id": "E06",
+          "notice_id": "N05",
+          "canonical_key": "kosmes:2027-youth-academy",
+          "content_hash": "ad939cbcbb183fcf",
+          "status": "CARD",
+          "reason_code": "INELIGIBLE",
+          "summary": "연령 초과 (만 34세 이하, 신청자 만 38세)로 인한 자격 미달",
+          "deadline": "2026-12-31T18:00:00+09:00",
+          "requirements": [
+            "입교신청서",
+            "사업계획서",
+            "대표자 이력서"
+          ]
+        }
+      },
+      "approval": {
+        "requested": false
+      },
+      "verify": [
+        {
+          "notice_id": "N05",
+          "expected": "NOT_RECOMMENDED/INELIGIBLE",
+          "recorded": "CARD/INELIGIBLE",
+          "match": true
+        }
+      ],
+      "cards": {
+        "N05": [
+          "cards/N05_verdict.md"
+        ]
+      },
+      "cards_written": [
+        "cards/N05_verdict.md"
+      ],
+      "elapsed_sec": 13.8,
+      "tool_calls": 4
+    },
+    {
+      "event_id": "E07",
+      "type": "notice_updated",
+      "verdicts": {
+        "N06": {
+          "notice_id": "N06",
+          "canonical_key": "mapo:2027-youth-digital-jobs",
+          "content_hash": "31b7654859674883",
+          "action": "SILENT",
+          "reason_code": "OUT_OF_SCOPE",
+          "summary": "현재 목표와 무관한 분야 — 말하지 않음",
+          "gates": [
+            {
+              "gate": "G1_중복",
+              "passed": true,
+              "reason": "처음 보는 내용 지문",
+              "evidence": [
+                "hash 31b7654859674883"
+              ]
+            },
+            {
+              "gate": "G2_상태",
+              "passed": true,
+              "reason": "미처리 건",
+              "evidence": []
+            },
+            {
+              "gate": "G3_마감",
+              "passed": true,
+              "reason": "마감 D-13",
+              "evidence": [
+                "마감 2026-12-31 18:00"
+              ]
+            },
+            {
+              "gate": "G4_자격",
+              "passed": true,
+              "reason": "자격 조항 충족",
+              "evidence": [
+                "연령: 만 39세 이하 (신청자 38세)",
+                "신분: 미취업자"
+              ]
+            },
+            {
+              "gate": "G5_여유",
+              "passed": true,
+              "reason": "준비 3일 / 남은 사용 가능일 12일",
+              "evidence": [
+                "제출서류 3종 → 작성 부담 2.5일 → 준비 3일 필요"
+              ]
+            },
+            {
+              "gate": "G6_정합",
+              "passed": false,
+              "reason": "현재 목표 'startup_funding'와 무관한 분야(employment)",
+              "evidence": [
+                "우선 분야: startup_funding, competition"
+              ]
+            }
+          ],
+          "evidence": [
+            "연령: 만 39세 이하 (신청자 38세)",
+            "신분: 미취업자"
+          ],
+          "metrics": {
+            "days_left": 13,
+            "required_prep_days": 3,
+            "prep_basis": [
+              "제출서류 3종 → 작성 부담 2.5일 → 준비 3일 필요"
+            ],
+            "usable_days": 12,
+            "feasible_start": "2026-12-18"
+          },
+          "delta": [],
+          "needs_check": []
+        }
+      },
+      "recorded": {
+        "N06": {
+          "ts": "2026-12-18T10:29:47+09:00",
+          "run_id": "2026-12-18_startup",
+          "event_id": "E07",
+          "notice_id": "N06",
+          "canonical_key": "mapo:2027-youth-digital-jobs",
+          "content_hash": "31b7654859674883",
+          "status": "SILENT",
+          "reason_code": "OUT_OF_SCOPE",
+          "summary": "이전 이력 없음. 변경 공고 반영하여 재판정했으나 정합(G6) 미달(현재 목표 startup_funding와 무관한 employment 분야). 침묵 처리.",
+          "deadline": "2026-12-31T18:00:00+09:00",
+          "requirements": [
+            "참여신청서",
+            "이력서",
+            "포트폴리오"
+          ]
+        }
+      },
+      "approval": {
+        "requested": false
+      },
+      "verify": [
+        {
+          "notice_id": "N06",
+          "expected": "SILENT/OUT_OF_SCOPE",
+          "recorded": "SILENT/OUT_OF_SCOPE",
+          "match": true
+        }
+      ],
+      "cards": {},
+      "cards_written": [],
+      "elapsed_sec": 3.1,
+      "tool_calls": 4
+    },
+    {
+      "event_id": "E08",
+      "type": "notice_arrived",
+      "verdicts": {
+        "N07": {
+          "notice_id": "N07",
+          "canonical_key": "seoul:2026-12th-fixed-term",
+          "content_hash": "78d9cb566c586818",
+          "action": "SILENT",
+          "reason_code": "OUT_OF_SCOPE",
+          "summary": "현재 목표와 무관한 분야 — 말하지 않음",
+          "gates": [
+            {
+              "gate": "G1_중복",
+              "passed": true,
+              "reason": "처음 보는 내용 지문",
+              "evidence": [
+                "hash 78d9cb566c586818"
+              ]
+            },
+            {
+              "gate": "G2_상태",
+              "passed": true,
+              "reason": "미처리 건",
+              "evidence": []
+            },
+            {
+              "gate": "G3_마감",
+              "passed": true,
+              "reason": "마감 D-10",
+              "evidence": [
+                "마감 2026-12-28 18:00"
+              ]
+            },
+            {
+              "gate": "G4_자격",
+              "passed": true,
+              "reason": "자격 조항 충족 (확인 필요 2건)",
+              "evidence": [
+                "등록일 2026-12-18, 채용마감일 2026-12-28"
+              ]
+            },
+            {
+              "gate": "G5_여유",
+              "passed": true,
+              "reason": "준비 7일 / 남은 사용 가능일 9일",
+              "evidence": [
+                "제출서류 9종 → 작성 부담 7일 → 준비 7일 필요",
+                "작성 부담 큰 서류: 직무수행계획서"
+              ]
+            },
+            {
+              "gate": "G6_정합",
+              "passed": false,
+              "reason": "현재 목표 'startup_funding'와 무관한 분야(employment)",
+              "evidence": [
+                "우선 분야: startup_funding, competition"
+              ]
+            }
+          ],
+          "evidence": [
+            "등록일 2026-12-18, 채용마감일 2026-12-28"
+          ],
+          "metrics": {
+            "days_left": 10,
+            "required_prep_days": 7,
+            "prep_basis": [
+              "제출서류 9종 → 작성 부담 7일 → 준비 7일 필요",
+              "작성 부담 큰 서류: 직무수행계획서"
+            ],
+            "usable_days": 9,
+            "feasible_start": "2026-12-18"
+          },
+          "delta": [],
+          "needs_check": []
+        }
+      },
+      "recorded": {
+        "N07": {
+          "ts": "2026-12-18T10:29:50+09:00",
+          "run_id": "2026-12-18_startup",
+          "event_id": "E08",
+          "notice_id": "N07",
+          "canonical_key": "seoul:2026-12th-fixed-term",
+          "content_hash": "78d9cb566c586818",
+          "status": "SILENT",
+          "reason_code": "OUT_OF_SCOPE",
+          "summary": "G6 정합 판문 탈락: 현재 목표(startup_funding)와 무관한 채용 공고(employment)임.",
+          "deadline": "2026-12-28T18:00:00+09:00",
+          "requirements": [
+            "응시원서",
+            "이력서",
+            "자기소개서",
+            "직무수행계획서",
+            "개인정보 제공 동의서",
+            "자격요건 검증 동의서",
+            "주민등록초본",
+            "졸업증명서",
+            "경력증명서"
+          ]
+        }
+      },
+      "approval": {
+        "requested": false
+      },
+      "verify": [
+        {
+          "notice_id": "N07",
+          "expected": "SILENT/OUT_OF_SCOPE",
+          "recorded": "SILENT/OUT_OF_SCOPE",
+          "match": true
+        }
+      ],
+      "cards": {},
+      "cards_written": [],
+      "elapsed_sec": 2.3,
+      "tool_calls": 2
+    },
+    {
+      "event_id": "E09",
+      "type": "notice_arrived",
+      "verdicts": {
+        "N08": {
+          "notice_id": "N08",
+          "canonical_key": "nabo:2026-analyst",
+          "content_hash": "e9a18bf7799727e1",
+          "action": "SILENT",
+          "reason_code": "OUT_OF_SCOPE",
+          "summary": "현재 목표와 무관한 분야 — 말하지 않음",
+          "gates": [
+            {
+              "gate": "G1_중복",
+              "passed": true,
+              "reason": "처음 보는 내용 지문",
+              "evidence": [
+                "hash e9a18bf7799727e1"
+              ]
+            },
+            {
+              "gate": "G2_상태",
+              "passed": true,
+              "reason": "미처리 건",
+              "evidence": []
+            },
+            {
+              "gate": "G3_마감",
+              "passed": true,
+              "reason": "마감 D-11",
+              "evidence": [
+                "마감 2026-12-29 18:00"
+              ]
+            },
+            {
+              "gate": "G4_자격",
+              "passed": true,
+              "reason": "자격 조항 충족 (확인 필요 2건)",
+              "evidence": []
+            },
+            {
+              "gate": "G5_여유",
+              "passed": true,
+              "reason": "준비 5일 / 남은 사용 가능일 10일",
+              "evidence": [
+                "제출서류 5종 → 작성 부담 5일 → 준비 5일 필요",
+                "작성 부담 큰 서류: 직무수행계획서"
+              ]
+            },
+            {
+              "gate": "G6_정합",
+              "passed": false,
+              "reason": "현재 목표 'startup_funding'와 무관한 분야(employment)",
+              "evidence": [
+                "우선 분야: startup_funding, competition"
+              ]
+            }
+          ],
+          "evidence": [],
+          "metrics": {
+            "days_left": 11,
+            "required_prep_days": 5,
+            "prep_basis": [
+              "제출서류 5종 → 작성 부담 5일 → 준비 5일 필요",
+              "작성 부담 큰 서류: 직무수행계획서"
+            ],
+            "usable_days": 10,
+            "feasible_start": "2026-12-18"
+          },
+          "delta": [],
+          "needs_check": []
+        }
+      },
+      "recorded": {
+        "N08": {
+          "ts": "2026-12-18T10:29:56+09:00",
+          "run_id": "2026-12-18_startup",
+          "event_id": "E09",
+          "notice_id": "N08",
+          "canonical_key": "nabo:2026-analyst",
+          "content_hash": "e9a18bf7799727e1",
+          "status": "SILENT",
+          "reason_code": "OUT_OF_SCOPE",
+          "summary": "G6_정합 불패: 현재 목표(startup_funding)와 무관한 공고(employment)",
+          "deadline": "2026-12-29T18:00:00+09:00",
+          "requirements": [
+            "응시원서",
+            "이력서",
+            "자기소개서",
+            "직무수행계획서",
+            "경력증명서"
+          ]
+        }
+      },
+      "approval": {
+        "requested": false
+      },
+      "verify": [
+        {
+          "notice_id": "N08",
+          "expected": "SILENT/OUT_OF_SCOPE",
+          "recorded": "SILENT/OUT_OF_SCOPE",
+          "match": true
+        }
+      ],
+      "cards": {},
+      "cards_written": [],
+      "elapsed_sec": 7.3,
+      "tool_calls": 2
+    },
+    {
+      "event_id": "E10",
+      "type": "daily_batch",
+      "batch_policy": {
+        "batch_id": "batch-2026-12-18",
+        "cap": 3,
+        "allowed": [
+          "N16"
+        ]
+      },
+      "verdicts": {
+        "N11": {
+          "notice_id": "N11",
+          "canonical_key": "seodaemun:2026-youth-space",
+          "content_hash": "98256fef2263d624",
+          "action": "SILENT",
+          "reason_code": "DAILY_CAP",
+          "summary": "오늘 말할 건수 초과 — 다음 배치로 보류",
+          "gates": [
+            {
+              "gate": "G1_중복",
+              "passed": true,
+              "reason": "처음 보는 내용 지문",
+              "evidence": [
+                "hash 98256fef2263d624"
+              ]
+            },
+            {
+              "gate": "G2_상태",
+              "passed": true,
+              "reason": "미처리 건",
+              "evidence": []
+            },
+            {
+              "gate": "G3_마감",
+              "passed": true,
+              "reason": "마감 D-12",
+              "evidence": [
+                "마감 2026-12-30 18:00"
+              ]
+            },
+            {
+              "gate": "G4_자격",
+              "passed": true,
+              "reason": "자격 조항 충족 (확인 필요 1건)",
+              "evidence": []
+            },
+            {
+              "gate": "G5_여유",
+              "passed": true,
+              "reason": "준비 3일 / 남은 사용 가능일 11일",
+              "evidence": [
+                "제출서류 4종 → 작성 부담 3일 → 준비 3일 필요"
+              ]
+            },
+            {
+              "gate": "S_일일상한",
+              "passed": false,
+              "reason": "오늘 말할 수 있는 3건을 넘김 — 다음 배치로 보류",
+              "evidence": [
+                "오늘 카드 대상: N16"
+              ]
+            }
+          ],
+          "evidence": [],
+          "metrics": {
+            "days_left": 12,
+            "required_prep_days": 3,
+            "prep_basis": [
+              "제출서류 4종 → 작성 부담 3일 → 준비 3일 필요"
+            ],
+            "usable_days": 11,
+            "feasible_start": "2026-12-18"
+          },
+          "delta": [],
+          "needs_check": []
+        },
+        "N12": {
+          "notice_id": "N12",
+          "canonical_key": "mofa:2026-interpreter",
+          "content_hash": "fdf765e127ce61fd",
+          "action": "SILENT",
+          "reason_code": "DAILY_CAP",
+          "summary": "오늘 말할 건수 초과 — 다음 배치로 보류",
+          "gates": [
+            {
+              "gate": "G1_중복",
+              "passed": true,
+              "reason": "처음 보는 내용 지문",
+              "evidence": [
+                "hash fdf765e127ce61fd"
+              ]
+            },
+            {
+              "gate": "G2_상태",
+              "passed": true,
+              "reason": "미처리 건",
+              "evidence": []
+            },
+            {
+              "gate": "G3_마감",
+              "passed": true,
+              "reason": "마감 D-11",
+              "evidence": [
+                "마감 2026-12-29 18:00"
+              ]
+            },
+            {
+              "gate": "G4_자격",
+              "passed": true,
+              "reason": "자격 조항 충족 (확인 필요 1건)",
+              "evidence": []
+            },
+            {
+              "gate": "G5_여유",
+              "passed": true,
+              "reason": "준비 4일 / 남은 사용 가능일 10일",
+              "evidence": [
+                "제출서류 5종 → 작성 부담 4일 → 준비 4일 필요"
+              ]
+            },
+            {
+              "gate": "S_일일상한",
+              "passed": false,
+              "reason": "오늘 말할 수 있는 3건을 넘김 — 다음 배치로 보류",
+              "evidence": [
+                "오늘 카드 대상: N16"
+              ]
+            }
+          ],
+          "evidence": [],
+          "metrics": {
+            "days_left": 11,
+            "required_prep_days": 4,
+            "prep_basis": [
+              "제출서류 5종 → 작성 부담 4일 → 준비 4일 필요"
+            ],
+            "usable_days": 10,
+            "feasible_start": "2026-12-18"
+          },
+          "delta": [],
+          "needs_check": []
+        },
+        "N13": {
+          "notice_id": "N13",
+          "canonical_key": "nhrck:2026-fixed-term",
+          "content_hash": "e528c2a74479920c",
+          "action": "SILENT",
+          "reason_code": "DAILY_CAP",
+          "summary": "오늘 말할 건수 초과 — 다음 배치로 보류",
+          "gates": [
+            {
+              "gate": "G1_중복",
+              "passed": true,
+              "reason": "처음 보는 내용 지문",
+              "evidence": [
+                "hash e528c2a74479920c"
+              ]
+            },
+            {
+              "gate": "G2_상태",
+              "passed": true,
+              "reason": "미처리 건",
+              "evidence": []
+            },
+            {
+              "gate": "G3_마감",
+              "passed": true,
+              "reason": "마감 D-10",
+              "evidence": [
+                "마감 2026-12-28 18:00"
+              ]
+            },
+            {
+              "gate": "G4_자격",
+              "passed": true,
+              "reason": "자격 조항 충족 (확인 필요 1건)",
+              "evidence": []
+            },
+            {
+              "gate": "G5_여유",
+              "passed": true,
+              "reason": "준비 3일 / 남은 사용 가능일 9일",
+              "evidence": [
+                "제출서류 4종 → 작성 부담 3일 → 준비 3일 필요"
+              ]
+            },
+            {
+              "gate": "S_일일상한",
+              "passed": false,
+              "reason": "오늘 말할 수 있는 3건을 넘김 — 다음 배치로 보류",
+              "evidence": [
+                "오늘 카드 대상: N16"
+              ]
+            }
+          ],
+          "evidence": [],
+          "metrics": {
+            "days_left": 10,
+            "required_prep_days": 3,
+            "prep_basis": [
+              "제출서류 4종 → 작성 부담 3일 → 준비 3일 필요"
+            ],
+            "usable_days": 9,
+            "feasible_start": "2026-12-18"
+          },
+          "delta": [],
+          "needs_check": []
+        },
+        "N16": {
+          "notice_id": "N16",
+          "canonical_key": "nia:2027-public-data-ai-idea",
+          "content_hash": "5b7732091156b5be",
+          "action": "ACT",
+          "reason_code": "ACT",
+          "summary": "지금 판단이 필요한 공고 — 카드 생성 (D-21, 준비 4일)",
+          "gates": [
+            {
+              "gate": "G1_중복",
+              "passed": true,
+              "reason": "처음 보는 내용 지문",
+              "evidence": [
+                "hash 5b7732091156b5be"
+              ]
+            },
+            {
+              "gate": "G2_상태",
+              "passed": true,
+              "reason": "미처리 건",
+              "evidence": []
+            },
+            {
+              "gate": "G3_마감",
+              "passed": true,
+              "reason": "마감 D-21",
+              "evidence": [
+                "마감 2027-01-08 18:00"
+              ]
+            },
+            {
+              "gate": "G4_자격",
+              "passed": true,
+              "reason": "자격 조항 충족",
+              "evidence": [
+                "개인 또는 5인 이하 팀"
+              ]
+            },
+            {
+              "gate": "G5_여유",
+              "passed": true,
+              "reason": "준비 4일 / 남은 사용 가능일 20일",
+              "evidence": [
+                "제출서류 3종 → 작성 부담 4일 → 준비 4일 필요",
+                "작성 부담 큰 서류: 아이디어 기획서"
+              ]
+            },
+            {
+              "gate": "S_일일상한",
+              "passed": true,
+              "reason": "오늘 카드 대상에 포함",
+              "evidence": []
+            },
+            {
+              "gate": "G6_정합",
+              "passed": true,
+              "reason": "목표 'startup_funding'와 일치(competition)",
+              "evidence": [
+                "우선 분야: startup_funding, competition"
+              ]
+            }
+          ],
+          "evidence": [
+            "개인 또는 5인 이하 팀"
+          ],
+          "metrics": {
+            "days_left": 21,
+            "required_prep_days": 4,
+            "prep_basis": [
+              "제출서류 3종 → 작성 부담 4일 → 준비 4일 필요",
+              "작성 부담 큰 서류: 아이디어 기획서"
+            ],
+            "usable_days": 20,
+            "feasible_start": "2026-12-18"
+          },
+          "delta": [],
+          "needs_check": []
+        },
+        "N17": {
+          "notice_id": "N17",
+          "canonical_key": "seoul:2027-youth-job-search",
+          "content_hash": "74497576df5ea28e",
+          "action": "SILENT",
+          "reason_code": "DAILY_CAP",
+          "summary": "오늘 말할 건수 초과 — 다음 배치로 보류",
+          "gates": [
+            {
+              "gate": "G1_중복",
+              "passed": true,
+              "reason": "처음 보는 내용 지문",
+              "evidence": [
+                "hash 74497576df5ea28e"
+              ]
+            },
+            {
+              "gate": "G2_상태",
+              "passed": true,
+              "reason": "미처리 건",
+              "evidence": []
+            },
+            {
+              "gate": "G3_마감",
+              "passed": true,
+              "reason": "마감 D-13",
+              "evidence": [
+                "마감 2026-12-31 18:00"
+              ]
+            },
+            {
+              "gate": "G4_자격",
+              "passed": true,
+              "reason": "자격 조항 충족",
+              "evidence": [
+                "연령: 만 39세 이하 (신청자 38세)",
+                "신분: 미취업자"
+              ]
+            },
+            {
+              "gate": "G5_여유",
+              "passed": true,
+              "reason": "준비 2일 / 남은 사용 가능일 12일",
+              "evidence": [
+                "제출서류 2종 → 작성 부담 1.5일 → 준비 2일 필요"
+              ]
+            },
+            {
+              "gate": "S_일일상한",
+              "passed": false,
+              "reason": "오늘 말할 수 있는 3건을 넘김 — 다음 배치로 보류",
+              "evidence": [
+                "오늘 카드 대상: N16"
+              ]
+            }
+          ],
+          "evidence": [
+            "연령: 만 39세 이하 (신청자 38세)",
+            "신분: 미취업자"
+          ],
+          "metrics": {
+            "days_left": 13,
+            "required_prep_days": 2,
+            "prep_basis": [
+              "제출서류 2종 → 작성 부담 1.5일 → 준비 2일 필요"
+            ],
+            "usable_days": 12,
+            "feasible_start": "2026-12-18"
+          },
+          "delta": [],
+          "needs_check": []
+        }
+      },
+      "recorded": {
+        "N11": {
+          "ts": "2026-12-18T10:30:03+09:00",
+          "run_id": "2026-12-18_startup",
+          "event_id": "E10",
+          "notice_id": "N11",
+          "canonical_key": "seodaemun:2026-youth-space",
+          "content_hash": "98256fef2263d624",
+          "status": "SILENT",
+          "reason_code": "DAILY_CAP",
+          "summary": "일일 상한 초과로 인한 보류",
+          "deadline": "2026-12-30T18:00:00+09:00",
+          "requirements": [
+            "응시원서",
+            "이력서",
+            "자기소개서",
+            "경력증명서"
+          ]
+        },
+        "N12": {
+          "ts": "2026-12-18T10:30:03+09:00",
+          "run_id": "2026-12-18_startup",
+          "event_id": "E10",
+          "notice_id": "N12",
+          "canonical_key": "mofa:2026-interpreter",
+          "content_hash": "fdf765e127ce61fd",
+          "status": "SILENT",
+          "reason_code": "DAILY_CAP",
+          "summary": "일일 상한 초과로 인한 보류",
+          "deadline": "2026-12-29T18:00:00+09:00",
+          "requirements": [
+            "응시원서",
+            "이력서",
+            "자기소개서",
+            "경력증명서",
+            "어학성적 증명서"
+          ]
+        },
+        "N13": {
+          "ts": "2026-12-18T10:30:03+09:00",
+          "run_id": "2026-12-18_startup",
+          "event_id": "E10",
+          "notice_id": "N13",
+          "canonical_key": "nhrck:2026-fixed-term",
+          "content_hash": "e528c2a74479920c",
+          "status": "SILENT",
+          "reason_code": "DAILY_CAP",
+          "summary": "일일 상한 초과로 인한 보류",
+          "deadline": "2026-12-28T18:00:00+09:00",
+          "requirements": [
+            "응시원서",
+            "이력서",
+            "자기소개서",
+            "경력증명서"
+          ]
+        },
+        "N17": {
+          "ts": "2026-12-18T10:30:03+09:00",
+          "run_id": "2026-12-18_startup",
+          "event_id": "E10",
+          "notice_id": "N17",
+          "canonical_key": "seoul:2027-youth-job-search",
+          "content_hash": "74497576df5ea28e",
+          "status": "SILENT",
+          "reason_code": "DAILY_CAP",
+          "summary": "일일 상한 초과로 인한 보류",
+          "deadline": "2026-12-31T18:00:00+09:00",
+          "requirements": [
+            "참여신청서",
+            "자기소개서"
+          ]
+        },
+        "N16": {
+          "ts": "2026-12-18T10:30:03+09:00",
+          "run_id": "2026-12-18_startup",
+          "event_id": "E10",
+          "notice_id": "N16",
+          "canonical_key": "nia:2027-public-data-ai-idea",
+          "content_hash": "5b7732091156b5be",
+          "status": "CARD",
+          "reason_code": "ACT",
+          "summary": "ACT 판정: 2027 공공데이터·AI 활용 아이디어 공모전",
+          "deadline": "2027-01-08T18:00:00+09:00",
+          "requirements": [
+            "참가신청서",
+            "아이디어 기획서",
+            "포트폴리오"
+          ]
+        }
+      },
+      "approval": {
+        "requested": false
+      },
+      "verify": [
+        {
+          "notice_id": "N11",
+          "expected": "SILENT/DAILY_CAP",
+          "recorded": "SILENT/DAILY_CAP",
+          "match": true
+        },
+        {
+          "notice_id": "N12",
+          "expected": "SILENT/DAILY_CAP",
+          "recorded": "SILENT/DAILY_CAP",
+          "match": true
+        },
+        {
+          "notice_id": "N13",
+          "expected": "SILENT/DAILY_CAP",
+          "recorded": "SILENT/DAILY_CAP",
+          "match": true
+        },
+        {
+          "notice_id": "N16",
+          "expected": "ACT/ACT",
+          "recorded": "CARD/ACT",
+          "match": true
+        },
+        {
+          "notice_id": "N17",
+          "expected": "SILENT/DAILY_CAP",
+          "recorded": "SILENT/DAILY_CAP",
+          "match": true
+        }
+      ],
+      "cards": {
+        "N16": [
+          "cards/N16_verdict.md",
+          "cards/N16_checklist.md"
+        ]
+      },
+      "cards_written": [
+        "cards/N16_verdict.md",
+        "cards/N16_checklist.md"
+      ],
+      "elapsed_sec": 16.3,
+      "tool_calls": 12
+    }
+  ],
+  "tool_calls": [
+    {
+      "ts": "2026-12-18T10:27:59+09:00",
+      "event_id": "E01",
+      "tool": "run_gate",
+      "args": {
+        "notice_id": "N01"
+      },
+      "result": "ACT/ACT"
+    },
+    {
+      "ts": "2026-12-18T10:28:00+09:00",
+      "event_id": "E01",
+      "tool": "load_notice",
+      "args": {
+        "notice_id": "N01"
+      },
+      "result": "원문 반환"
+    },
+    {
+      "ts": "2026-12-18T10:28:01+09:00",
+      "event_id": "E01",
+      "tool": "write_decision",
+      "args": {
+        "notice_id": "N01",
+        "action": "ACT"
+      },
+      "result": "원장 기록"
+    },
+    {
+      "ts": "2026-12-18T10:28:03+09:00",
+      "event_id": "E01",
+      "tool": "write_card",
+      "args": {
+        "notice_id": "N01",
+        "kind": "판단카드"
+      },
+      "result": "저장 N01_verdict.md"
+    },
+    {
+      "ts": "2026-12-18T10:28:44+09:00",
+      "event_id": "E01",
+      "tool": "write_card",
+      "args": {
+        "notice_id": "N01",
+        "kind": "체크리스트"
+      },
+      "result": "저장 N01_checklist.md"
+    },
+    {
+      "ts": "2026-12-18T10:28:45+09:00",
+      "event_id": "E02",
+      "tool": "run_gate",
+      "args": {
+        "notice_id": "N02"
+      },
+      "result": "NOT_RECOMMENDED/TOO_LATE"
+    },
+    {
+      "ts": "2026-12-18T10:28:47+09:00",
+      "event_id": "E02",
+      "tool": "write_decision",
+      "args": {
+        "notice_id": "N02",
+        "action": "NOT_RECOMMENDED"
+      },
+      "result": "원장 기록"
+    },
+    {
+      "ts": "2026-12-18T10:28:48+09:00",
+      "event_id": "E02",
+      "tool": "load_notice",
+      "args": {
+        "notice_id": "N02"
+      },
+      "result": "원문 반환"
+    },
+    {
+      "ts": "2026-12-18T10:28:51+09:00",
+      "event_id": "E02",
+      "tool": "write_card",
+      "args": {
+        "notice_id": "N02",
+        "kind": "판단카드"
+      },
+      "result": "저장 N02_verdict.md"
+    },
+    {
+      "ts": "2026-12-18T10:28:54+09:00",
+      "event_id": "E03",
+      "tool": "run_gate",
+      "args": {
+        "notice_id": "N02"
+      },
+      "result": "SILENT/DUPLICATE"
+    },
+    {
+      "ts": "2026-12-18T10:28:56+09:00",
+      "event_id": "E03",
+      "tool": "write_decision",
+      "args": {
+        "notice_id": "N02",
+        "action": "SILENT"
+      },
+      "result": "원장 기록"
+    },
+    {
+      "ts": "2026-12-18T10:29:05+09:00",
+      "event_id": "E04",
+      "tool": "run_gate",
+      "args": {
+        "notice_id": "N03"
+      },
+      "result": "SILENT/ALREADY_HANDLED"
+    },
+    {
+      "ts": "2026-12-18T10:29:16+09:00",
+      "event_id": "E04",
+      "tool": "write_decision",
+      "args": {
+        "notice_id": "N03",
+        "action": "SILENT"
+      },
+      "result": "원장 기록"
+    },
+    {
+      "ts": "2026-12-18T10:29:25+09:00",
+      "event_id": "E05",
+      "tool": "run_gate",
+      "args": {
+        "notice_id": "N04"
+      },
+      "result": "SILENT/EXPIRED"
+    },
+    {
+      "ts": "2026-12-18T10:29:30+09:00",
+      "event_id": "E05",
+      "tool": "write_decision",
+      "args": {
+        "notice_id": "N04",
+        "action": "SILENT"
+      },
+      "result": "원장 기록"
+    },
+    {
+      "ts": "2026-12-18T10:29:40+09:00",
+      "event_id": "E06",
+      "tool": "run_gate",
+      "args": {
+        "notice_id": "N05"
+      },
+      "result": "NOT_RECOMMENDED/INELIGIBLE"
+    },
+    {
+      "ts": "2026-12-18T10:29:41+09:00",
+      "event_id": "E06",
+      "tool": "write_decision",
+      "args": {
+        "notice_id": "N05",
+        "action": "NOT_RECOMMENDED"
+      },
+      "result": "원장 기록"
+    },
+    {
+      "ts": "2026-12-18T10:29:42+09:00",
+      "event_id": "E06",
+      "tool": "load_notice",
+      "args": {
+        "notice_id": "N05"
+      },
+      "result": "원문 반환"
+    },
+    {
+      "ts": "2026-12-18T10:29:44+09:00",
+      "event_id": "E06",
+      "tool": "write_card",
+      "args": {
+        "notice_id": "N05",
+        "kind": "판단카드"
+      },
+      "result": "저장 N05_verdict.md"
+    },
+    {
+      "ts": "2026-12-18T10:29:45+09:00",
+      "event_id": "E07",
+      "tool": "get_decision_history",
+      "args": {
+        "canonical_key": "N06"
+      },
+      "result": "0건 반환"
+    },
+    {
+      "ts": "2026-12-18T10:29:47+09:00",
+      "event_id": "E07",
+      "tool": "load_notice",
+      "args": {
+        "notice_id": "N06"
+      },
+      "result": "원문 반환"
+    },
+    {
+      "ts": "2026-12-18T10:29:47+09:00",
+      "event_id": "E07",
+      "tool": "run_gate",
+      "args": {
+        "notice_id": "N06"
+      },
+      "result": "SILENT/OUT_OF_SCOPE"
+    },
+    {
+      "ts": "2026-12-18T10:29:47+09:00",
+      "event_id": "E07",
+      "tool": "write_decision",
+      "args": {
+        "notice_id": "N06",
+        "action": "SILENT"
+      },
+      "result": "원장 기록"
+    },
+    {
+      "ts": "2026-12-18T10:29:49+09:00",
+      "event_id": "E08",
+      "tool": "run_gate",
+      "args": {
+        "notice_id": "N07"
+      },
+      "result": "SILENT/OUT_OF_SCOPE"
+    },
+    {
+      "ts": "2026-12-18T10:29:50+09:00",
+      "event_id": "E08",
+      "tool": "write_decision",
+      "args": {
+        "notice_id": "N07",
+        "action": "SILENT"
+      },
+      "result": "원장 기록"
+    },
+    {
+      "ts": "2026-12-18T10:29:54+09:00",
+      "event_id": "E09",
+      "tool": "run_gate",
+      "args": {
+        "notice_id": "N08"
+      },
+      "result": "SILENT/OUT_OF_SCOPE"
+    },
+    {
+      "ts": "2026-12-18T10:29:56+09:00",
+      "event_id": "E09",
+      "tool": "write_decision",
+      "args": {
+        "notice_id": "N08",
+        "action": "SILENT"
+      },
+      "result": "원장 기록"
+    },
+    {
+      "ts": "2026-12-18T10:30:00+09:00",
+      "event_id": "E10",
+      "tool": "run_gate",
+      "args": {
+        "notice_id": "N11"
+      },
+      "result": "SILENT/DAILY_CAP"
+    },
+    {
+      "ts": "2026-12-18T10:30:00+09:00",
+      "event_id": "E10",
+      "tool": "run_gate",
+      "args": {
+        "notice_id": "N12"
+      },
+      "result": "SILENT/DAILY_CAP"
+    },
+    {
+      "ts": "2026-12-18T10:30:00+09:00",
+      "event_id": "E10",
+      "tool": "run_gate",
+      "args": {
+        "notice_id": "N13"
+      },
+      "result": "SILENT/DAILY_CAP"
+    },
+    {
+      "ts": "2026-12-18T10:30:00+09:00",
+      "event_id": "E10",
+      "tool": "run_gate",
+      "args": {
+        "notice_id": "N16"
+      },
+      "result": "ACT/ACT"
+    },
+    {
+      "ts": "2026-12-18T10:30:00+09:00",
+      "event_id": "E10",
+      "tool": "run_gate",
+      "args": {
+        "notice_id": "N17"
+      },
+      "result": "SILENT/DAILY_CAP"
+    },
+    {
+      "ts": "2026-12-18T10:30:03+09:00",
+      "event_id": "E10",
+      "tool": "write_decision",
+      "args": {
+        "notice_id": "N11",
+        "action": "SILENT"
+      },
+      "result": "원장 기록"
+    },
+    {
+      "ts": "2026-12-18T10:30:03+09:00",
+      "event_id": "E10",
+      "tool": "write_decision",
+      "args": {
+        "notice_id": "N12",
+        "action": "SILENT"
+      },
+      "result": "원장 기록"
+    },
+    {
+      "ts": "2026-12-18T10:30:03+09:00",
+      "event_id": "E10",
+      "tool": "write_decision",
+      "args": {
+        "notice_id": "N13",
+        "action": "SILENT"
+      },
+      "result": "원장 기록"
+    },
+    {
+      "ts": "2026-12-18T10:30:03+09:00",
+      "event_id": "E10",
+      "tool": "write_decision",
+      "args": {
+        "notice_id": "N17",
+        "action": "SILENT"
+      },
+      "result": "원장 기록"
+    },
+    {
+      "ts": "2026-12-18T10:30:03+09:00",
+      "event_id": "E10",
+      "tool": "write_decision",
+      "args": {
+        "notice_id": "N16",
+        "action": "ACT"
+      },
+      "result": "원장 기록"
+    },
+    {
+      "ts": "2026-12-18T10:30:03+09:00",
+      "event_id": "E10",
+      "tool": "write_card",
+      "args": {
+        "notice_id": "N16",
+        "kind": "판단카드"
+      },
+      "result": "저장 N16_verdict.md"
+    },
+    {
+      "ts": "2026-12-18T10:30:04+09:00",
+      "event_id": "E10",
+      "tool": "write_card",
+      "args": {
+        "notice_id": "N16",
+        "kind": "체크리스트"
+      },
+      "result": "저장 N16_checklist.md"
+    }
+  ],
+  "outbox": []
+}

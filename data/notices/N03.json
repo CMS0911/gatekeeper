@@ -1,0 +1,31 @@
+{
+  "notice_id": "N03",
+  "title": "[샘플] 2027 청년 일경험(체험형 인턴) 지원사업",
+  "organization": "고용노동부 서울지방고용노동청",
+  "url": "https://www.work24.go.kr/ (샘플 — 실제 공고 아님)",
+  "canonical_key": "moel:2027-youth-experience",
+  "category": "employment",
+  "deadline": "2026-12-31T18:00:00+09:00",
+  "collected_at": "2026-12-18",
+  "source_type": "synthetic_sample",
+  "eligibility": {
+    "age_max": 34,
+    "employment_status": [
+      "미취업자"
+    ],
+    "clauses": [
+      "만 34세 이하 미취업 청년"
+    ]
+  },
+  "requirements": [
+    "참여신청서",
+    "자기소개서",
+    "주민등록초본"
+  ],
+  "requirements_verified": true,
+  "body_excerpt": "체험형 인턴 3개월. 이미 신청 완료한 건으로 원장에 기록되어 있다.",
+  "raw_text": "체험형 인턴 3개월. 이미 신청 완료한 건으로 원장에 기록되어 있다.",
+  "contact": "02-2004-7000",
+  "version": 1,
+  "revision_note": ""
+}

@@ -1,0 +1,33 @@
+{
+  "notice_id": "N01",
+  "title": "[샘플] 2027 송파구 청년 창업스쿨 1기 참여자 모집",
+  "organization": "송파구청 일자리정책과",
+  "url": "https://www.songpa.go.kr/ (샘플 — 실제 공고 아님)",
+  "canonical_key": "songpa:2027-youth-startup-school",
+  "category": "startup_funding",
+  "deadline": "2026-12-30T18:00:00+09:00",
+  "collected_at": "2026-12-18",
+  "source_type": "synthetic_sample",
+  "eligibility": {
+    "business_registered_required": false,
+    "region": [
+      "서울",
+      "송파"
+    ],
+    "age_max": 39,
+    "clauses": [
+      "서울시 거주 만 39세 이하 예비창업자",
+      "사업자등록 없는 자"
+    ]
+  },
+  "requirements": [
+    "참가신청서",
+    "사업계획서"
+  ],
+  "requirements_verified": true,
+  "body_excerpt": "창업 교육 8주 + 멘토링. 예비창업자 대상, 사업자등록 보유자는 신청 불가.",
+  "raw_text": "창업 교육 8주 + 멘토링. 예비창업자 대상, 사업자등록 보유자는 신청 불가.",
+  "contact": "02-2147-2000",
+  "version": 1,
+  "revision_note": ""
+}

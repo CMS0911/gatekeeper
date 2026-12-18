@@ -1,0 +1,8 @@
+{
+  "event_id": "E04",
+  "type": "notice_arrived",
+  "notice_id": "N03",
+  "requested_action": "decide",
+  "received_at": "2026-12-18T10:15+09:00",
+  "note": "이미 지원한 사업 공고 재도착"
+}

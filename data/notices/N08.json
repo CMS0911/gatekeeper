@@ -1,0 +1,30 @@
+{
+  "notice_id": "N08",
+  "title": "국회예산정책처 임기제공무원 채용공고(분석관 2직위)",
+  "organization": "국회 국회예산정책처",
+  "url": "https://gongwork.com/kind/%EC%9E%84%EA%B8%B0%EC%A0%9C/%EC%84%9C%EC%9A%B8/",
+  "canonical_key": "nabo:2026-analyst",
+  "category": "employment",
+  "deadline": "2026-12-29T18:00:00+09:00",
+  "collected_at": "2026-12-18",
+  "source_type": "public_notice",
+  "eligibility": {
+    "verification_needed": [
+      "분석관 응시자격(전공·경력) 원문 확인",
+      "제출서류 원문 확인"
+    ]
+  },
+  "requirements": [
+    "응시원서",
+    "이력서",
+    "자기소개서",
+    "직무수행계획서",
+    "경력증명서"
+  ],
+  "requirements_verified": false,
+  "body_excerpt": "국회예산정책처 임기제공무원(분석관 2직위). 마감 2026-12-29. 접수 방법 원문 확인 필요.",
+  "raw_text": "국회예산정책처 임기제공무원(분석관 2직위). 마감 2026-12-29. 접수 방법 원문 확인 필요.",
+  "contact": "",
+  "version": 1,
+  "revision_note": ""
+}

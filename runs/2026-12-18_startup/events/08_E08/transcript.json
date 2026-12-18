@@ -1,0 +1,53 @@
+{
+  "event": "E08",
+  "messages": [
+    {
+      "role": "human",
+      "content": "[이벤트] 새 공고 도착 (2026-12-18T10:44+09:00)\n공고 ID: N07\n제목: 2026년 제12회 서울특별시 임기제공무원 경력경쟁임용시험 공고 / 서울특별시 인재채용과\n요청: 판단 후 지원초안 작성과 발송(승인 필요)\n먼저 run_gate로 판정하고, 판정에 따라 행동해라.\n초안을 다 썼으면 send_application을 호출해라. 승인 여부는 시스템이 묻는다."
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "run_gate",
+          "args": {
+            "notice_id": "N07"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "{\n  \"notice_id\": \"N07\",\n  \"canonical_key\": \"seoul:2026-12th-fixed-term\",\n  \"content_hash\": \"78d9cb566c586818\",\n  \"action\": \"SILENT\",\n  \"reason_code\": \"OUT_OF_SCOPE\",\n  \"summary\": \"현재 목표와 무관한 분야 — 말하지 않음\",\n  \"gates\": [\n    {\n      \"gate\": \"G1_중복\",\n      \"passed\": true,\n      \"reason\": \"처음 보는 내용 지문\",\n      \"evidence\": [\n        \"hash 78d9cb566c586818\"\n      ]\n    },\n    {\n      \"gate\": \"G2_상태\",\n      \"passed\": true,\n      \"reason\": \"미처리 건\",\n      \"evidence\": []\n    },\n    {\n      \"gate\": \"G3_마감\",\n      \"passed\": true,\n      \"reason\": \"마감 D-10\",\n      \"evidence\": [\n        \"마감 2026-12-28 18:00\"\n      ]\n    },\n    {\n      \"gate\": \"G4_자격\",\n      \"passed\": true,\n      \"reason\": \"자격 조항 충족 (확인 필요 2건)\",\n      \"evidence\": [\n        \"등록일 2026-12-18, 채용마감일 2026-12-28\"\n      ]\n    },\n    {\n      \"gate\": \"G5_여유\",\n      \"passed\": true,\n      \"reason\": \"준비 7일 / 남은 사용 가능일 9일\",\n      \"evidence\": [\n        \"제출서류 9종 → 작성 부담 7일 → 준비 7일 필요\",\n        \"작성 부담 큰 서류: 직무수행계획서\"\n      ]\n    },\n    {\n      \"gate\": \"G6_정합\",\n      \"passed\": false,\n      \"reason\": \"현재 목표 'startup_funding'와 무관한 분야(employment)\",\n      \"evidence\": [\n        \"우선 분야: startup_funding, competition\"\n      ]\n    }\n  ],\n  \"evidence\": [\n    \"등록일 2026-12-18, 채용마감일 2026-12-28\"\n  ],\n  \"metrics\": {\n    \"days_left\": 10,\n    \"required_prep_days\": 7,\n    \"prep_basis\": [\n      \"제출서류 9종 → 작성 부담 7일 → 준비 7일 필요\",\n      \"작성 부담 큰 서류: 직무수행계획서\"\n    ],\n    \"usable_days\": 9,\n    \"feasible_start\": \"2026-12-18\"\n  },\n  \"delta\": [],\n  \"needs_check\": []\n}",
+      "name": "run_gate"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "write_decision",
+          "args": {
+            "note": "G6 정합 판문 탈락: 현재 목표(startup_funding)와 무관한 채용 공고(employment)임.",
+            "reason_code": "OUT_OF_SCOPE",
+            "notice_id": "N07",
+            "action": "SILENT"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "원장에 기록했다: SILENT/OUT_OF_SCOPE — G6 정합 판문 탈락: 현재 목표(startup_funding)와 무관한 채용 공고(employment)임.",
+      "name": "write_decision"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "name": "gatekeeper"
+    }
+  ]
+}

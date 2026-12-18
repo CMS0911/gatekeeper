@@ -1,0 +1,12 @@
+{
+  "event_id": "E04",
+  "type": "notice_arrived",
+  "notice_id": "N03",
+  "received_at": "2026-12-18T10:15+09:00",
+  "requested_action": "decide",
+  "approval": {},
+  "notice_ids": [],
+  "batch_id": null,
+  "previous_content_hash": null,
+  "note": "이미 지원한 사업 공고 재도착"
+}

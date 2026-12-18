@@ -1,0 +1,350 @@
+{
+  "N11": {
+    "notice_id": "N11",
+    "canonical_key": "seodaemun:2026-youth-space",
+    "content_hash": "98256fef2263d624",
+    "action": "SILENT",
+    "reason_code": "DAILY_CAP",
+    "summary": "오늘 말할 건수 초과 — 다음 배치로 보류",
+    "gates": [
+      {
+        "gate": "G1_중복",
+        "passed": true,
+        "reason": "처음 보는 내용 지문",
+        "evidence": [
+          "hash 98256fef2263d624"
+        ]
+      },
+      {
+        "gate": "G2_상태",
+        "passed": true,
+        "reason": "미처리 건",
+        "evidence": []
+      },
+      {
+        "gate": "G3_마감",
+        "passed": true,
+        "reason": "마감 D-12",
+        "evidence": [
+          "마감 2026-12-30 18:00"
+        ]
+      },
+      {
+        "gate": "G4_자격",
+        "passed": true,
+        "reason": "자격 조항 충족 (확인 필요 1건)",
+        "evidence": []
+      },
+      {
+        "gate": "G5_여유",
+        "passed": true,
+        "reason": "준비 3일 / 남은 사용 가능일 11일",
+        "evidence": [
+          "제출서류 4종 → 작성 부담 3일 → 준비 3일 필요"
+        ]
+      },
+      {
+        "gate": "S_일일상한",
+        "passed": false,
+        "reason": "오늘 말할 수 있는 3건을 넘김 — 다음 배치로 보류",
+        "evidence": [
+          "오늘 카드 대상: N16"
+        ]
+      }
+    ],
+    "evidence": [],
+    "metrics": {
+      "days_left": 12,
+      "required_prep_days": 3,
+      "prep_basis": [
+        "제출서류 4종 → 작성 부담 3일 → 준비 3일 필요"
+      ],
+      "usable_days": 11,
+      "feasible_start": "2026-12-18"
+    },
+    "delta": [],
+    "needs_check": []
+  },
+  "N12": {
+    "notice_id": "N12",
+    "canonical_key": "mofa:2026-interpreter",
+    "content_hash": "fdf765e127ce61fd",
+    "action": "SILENT",
+    "reason_code": "DAILY_CAP",
+    "summary": "오늘 말할 건수 초과 — 다음 배치로 보류",
+    "gates": [
+      {
+        "gate": "G1_중복",
+        "passed": true,
+        "reason": "처음 보는 내용 지문",
+        "evidence": [
+          "hash fdf765e127ce61fd"
+        ]
+      },
+      {
+        "gate": "G2_상태",
+        "passed": true,
+        "reason": "미처리 건",
+        "evidence": []
+      },
+      {
+        "gate": "G3_마감",
+        "passed": true,
+        "reason": "마감 D-11",
+        "evidence": [
+          "마감 2026-12-29 18:00"
+        ]
+      },
+      {
+        "gate": "G4_자격",
+        "passed": true,
+        "reason": "자격 조항 충족 (확인 필요 1건)",
+        "evidence": []
+      },
+      {
+        "gate": "G5_여유",
+        "passed": true,
+        "reason": "준비 4일 / 남은 사용 가능일 10일",
+        "evidence": [
+          "제출서류 5종 → 작성 부담 4일 → 준비 4일 필요"
+        ]
+      },
+      {
+        "gate": "S_일일상한",
+        "passed": false,
+        "reason": "오늘 말할 수 있는 3건을 넘김 — 다음 배치로 보류",
+        "evidence": [
+          "오늘 카드 대상: N16"
+        ]
+      }
+    ],
+    "evidence": [],
+    "metrics": {
+      "days_left": 11,
+      "required_prep_days": 4,
+      "prep_basis": [
+        "제출서류 5종 → 작성 부담 4일 → 준비 4일 필요"
+      ],
+      "usable_days": 10,
+      "feasible_start": "2026-12-18"
+    },
+    "delta": [],
+    "needs_check": []
+  },
+  "N13": {
+    "notice_id": "N13",
+    "canonical_key": "nhrck:2026-fixed-term",
+    "content_hash": "e528c2a74479920c",
+    "action": "SILENT",
+    "reason_code": "DAILY_CAP",
+    "summary": "오늘 말할 건수 초과 — 다음 배치로 보류",
+    "gates": [
+      {
+        "gate": "G1_중복",
+        "passed": true,
+        "reason": "처음 보는 내용 지문",
+        "evidence": [
+          "hash e528c2a74479920c"
+        ]
+      },
+      {
+        "gate": "G2_상태",
+        "passed": true,
+        "reason": "미처리 건",
+        "evidence": []
+      },
+      {
+        "gate": "G3_마감",
+        "passed": true,
+        "reason": "마감 D-10",
+        "evidence": [
+          "마감 2026-12-28 18:00"
+        ]
+      },
+      {
+        "gate": "G4_자격",
+        "passed": true,
+        "reason": "자격 조항 충족 (확인 필요 1건)",
+        "evidence": []
+      },
+      {
+        "gate": "G5_여유",
+        "passed": true,
+        "reason": "준비 3일 / 남은 사용 가능일 9일",
+        "evidence": [
+          "제출서류 4종 → 작성 부담 3일 → 준비 3일 필요"
+        ]
+      },
+      {
+        "gate": "S_일일상한",
+        "passed": false,
+        "reason": "오늘 말할 수 있는 3건을 넘김 — 다음 배치로 보류",
+        "evidence": [
+          "오늘 카드 대상: N16"
+        ]
+      }
+    ],
+    "evidence": [],
+    "metrics": {
+      "days_left": 10,
+      "required_prep_days": 3,
+      "prep_basis": [
+        "제출서류 4종 → 작성 부담 3일 → 준비 3일 필요"
+      ],
+      "usable_days": 9,
+      "feasible_start": "2026-12-18"
+    },
+    "delta": [],
+    "needs_check": []
+  },
+  "N16": {
+    "notice_id": "N16",
+    "canonical_key": "nia:2027-public-data-ai-idea",
+    "content_hash": "5b7732091156b5be",
+    "action": "ACT",
+    "reason_code": "ACT",
+    "summary": "지금 판단이 필요한 공고 — 카드 생성 (D-21, 준비 4일)",
+    "gates": [
+      {
+        "gate": "G1_중복",
+        "passed": true,
+        "reason": "처음 보는 내용 지문",
+        "evidence": [
+          "hash 5b7732091156b5be"
+        ]
+      },
+      {
+        "gate": "G2_상태",
+        "passed": true,
+        "reason": "미처리 건",
+        "evidence": []
+      },
+      {
+        "gate": "G3_마감",
+        "passed": true,
+        "reason": "마감 D-21",
+        "evidence": [
+          "마감 2027-01-08 18:00"
+        ]
+      },
+      {
+        "gate": "G4_자격",
+        "passed": true,
+        "reason": "자격 조항 충족",
+        "evidence": [
+          "개인 또는 5인 이하 팀"
+        ]
+      },
+      {
+        "gate": "G5_여유",
+        "passed": true,
+        "reason": "준비 4일 / 남은 사용 가능일 20일",
+        "evidence": [
+          "제출서류 3종 → 작성 부담 4일 → 준비 4일 필요",
+          "작성 부담 큰 서류: 아이디어 기획서"
+        ]
+      },
+      {
+        "gate": "S_일일상한",
+        "passed": true,
+        "reason": "오늘 카드 대상에 포함",
+        "evidence": []
+      },
+      {
+        "gate": "G6_정합",
+        "passed": true,
+        "reason": "목표 'startup_funding'와 일치(competition)",
+        "evidence": [
+          "우선 분야: startup_funding, competition"
+        ]
+      }
+    ],
+    "evidence": [
+      "개인 또는 5인 이하 팀"
+    ],
+    "metrics": {
+      "days_left": 21,
+      "required_prep_days": 4,
+      "prep_basis": [
+        "제출서류 3종 → 작성 부담 4일 → 준비 4일 필요",
+        "작성 부담 큰 서류: 아이디어 기획서"
+      ],
+      "usable_days": 20,
+      "feasible_start": "2026-12-18"
+    },
+    "delta": [],
+    "needs_check": []
+  },
+  "N17": {
+    "notice_id": "N17",
+    "canonical_key": "seoul:2027-youth-job-search",
+    "content_hash": "74497576df5ea28e",
+    "action": "SILENT",
+    "reason_code": "DAILY_CAP",
+    "summary": "오늘 말할 건수 초과 — 다음 배치로 보류",
+    "gates": [
+      {
+        "gate": "G1_중복",
+        "passed": true,
+        "reason": "처음 보는 내용 지문",
+        "evidence": [
+          "hash 74497576df5ea28e"
+        ]
+      },
+      {
+        "gate": "G2_상태",
+        "passed": true,
+        "reason": "미처리 건",
+        "evidence": []
+      },
+      {
+        "gate": "G3_마감",
+        "passed": true,
+        "reason": "마감 D-13",
+        "evidence": [
+          "마감 2026-12-31 18:00"
+        ]
+      },
+      {
+        "gate": "G4_자격",
+        "passed": true,
+        "reason": "자격 조항 충족",
+        "evidence": [
+          "연령: 만 39세 이하 (신청자 38세)",
+          "신분: 미취업자"
+        ]
+      },
+      {
+        "gate": "G5_여유",
+        "passed": true,
+        "reason": "준비 2일 / 남은 사용 가능일 12일",
+        "evidence": [
+          "제출서류 2종 → 작성 부담 1.5일 → 준비 2일 필요"
+        ]
+      },
+      {
+        "gate": "S_일일상한",
+        "passed": false,
+        "reason": "오늘 말할 수 있는 3건을 넘김 — 다음 배치로 보류",
+        "evidence": [
+          "오늘 카드 대상: N16"
+        ]
+      }
+    ],
+    "evidence": [
+      "연령: 만 39세 이하 (신청자 38세)",
+      "신분: 미취업자"
+    ],
+    "metrics": {
+      "days_left": 13,
+      "required_prep_days": 2,
+      "prep_basis": [
+        "제출서류 2종 → 작성 부담 1.5일 → 준비 2일 필요"
+      ],
+      "usable_days": 12,
+      "feasible_start": "2026-12-18"
+    },
+    "delta": [],
+    "needs_check": []
+  }
+}

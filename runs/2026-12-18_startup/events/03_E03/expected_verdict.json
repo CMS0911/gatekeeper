@@ -1,0 +1,24 @@
+{
+  "N02": {
+    "notice_id": "N02",
+    "canonical_key": "assembly:2026-records-ai-da",
+    "content_hash": "1646b43a6e656332",
+    "action": "SILENT",
+    "reason_code": "DUPLICATE",
+    "summary": "같은 공고가 이미 처리된 내용과 동일 — 말하지 않음",
+    "gates": [
+      {
+        "gate": "G1_중복",
+        "passed": false,
+        "reason": "같은 내용이 이미 처리됨 (2026-12-18, TOO_LATE)",
+        "evidence": [
+          "원장: N02 / 1646b43a6e656332"
+        ]
+      }
+    ],
+    "evidence": [],
+    "metrics": {},
+    "delta": [],
+    "needs_check": []
+  }
+}

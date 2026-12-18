@@ -1,0 +1,38 @@
+{
+  "N04": {
+    "notice_id": "N04",
+    "canonical_key": "seongbuk:2026-council-admin",
+    "content_hash": "9ebf99dde43373c7",
+    "action": "SILENT",
+    "reason_code": "EXPIRED",
+    "summary": "마감이 지난 공고 — 기록만 남김",
+    "gates": [
+      {
+        "gate": "G1_중복",
+        "passed": true,
+        "reason": "처음 보는 내용 지문",
+        "evidence": [
+          "hash 9ebf99dde43373c7"
+        ]
+      },
+      {
+        "gate": "G2_상태",
+        "passed": true,
+        "reason": "미처리 건",
+        "evidence": []
+      },
+      {
+        "gate": "G3_마감",
+        "passed": false,
+        "reason": "마감 경과 (2026-12-14)",
+        "evidence": [
+          "기준일 2026-12-18"
+        ]
+      }
+    ],
+    "evidence": [],
+    "metrics": {},
+    "delta": [],
+    "needs_check": []
+  }
+}

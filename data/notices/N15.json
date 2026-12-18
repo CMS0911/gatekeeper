@@ -1,0 +1,28 @@
+{
+  "notice_id": "N15",
+  "title": "2026년 예비창업패키지 예비창업자 모집(2차 수정공고)",
+  "organization": "중소벤처기업부·창업진흥원",
+  "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119019",
+  "canonical_key": "kstartup:2026-preliminary-package",
+  "category": "startup_funding",
+  "deadline": "2026-03-26T16:00:00+09:00",
+  "collected_at": "2026-12-18",
+  "source_type": "public_notice",
+  "eligibility": {
+    "business_registered_required": false,
+    "clauses": [
+      "신청자 명의의 사업자등록증을 보유하고 있지 않은 자(기준일 2026-01-22)",
+      "법인의 법률상 대표권을 가지고 있지 않은 자"
+    ]
+  },
+  "requirements": [
+    "사업계획서",
+    "증빙서류"
+  ],
+  "requirements_verified": true,
+  "body_excerpt": "중소벤처기업부 공고 제2026-207호. 접수 2026-03-06~03-26 18:00, K-Startup 온라인 신청. 사업화 자금 평균 0.4억원. 2026년 회차는 종료.",
+  "raw_text": "중소벤처기업부 공고 제2026-207호. 접수 2026-03-06~03-26 18:00, K-Startup 온라인 신청. 사업화 자금 평균 0.4억원. 2026년 회차는 종료.",
+  "contact": "1357",
+  "version": 1,
+  "revision_note": ""
+}

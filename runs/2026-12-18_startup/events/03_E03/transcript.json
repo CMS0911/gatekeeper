@@ -1,0 +1,53 @@
+{
+  "event": "E03",
+  "messages": [
+    {
+      "role": "human",
+      "content": "[이벤트] 새 공고 도착 (2026-12-18T10:09+09:00)\n공고 ID: N02\n제목: 2026년도 국회기록원 전문임기제공무원 다급(AI) 경력경쟁채용시험 공고 / 국회 국회기록원\n요청: 판단만\n먼저 run_gate로 판정하고, 판정에 따라 행동해라."
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "run_gate",
+          "args": {
+            "notice_id": "N02"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "{\n  \"notice_id\": \"N02\",\n  \"canonical_key\": \"assembly:2026-records-ai-da\",\n  \"content_hash\": \"1646b43a6e656332\",\n  \"action\": \"SILENT\",\n  \"reason_code\": \"DUPLICATE\",\n  \"summary\": \"같은 공고가 이미 처리된 내용과 동일 — 말하지 않음\",\n  \"gates\": [\n    {\n      \"gate\": \"G1_중복\",\n      \"passed\": false,\n      \"reason\": \"같은 내용이 이미 처리됨 (2026-12-18, TOO_LATE)\",\n      \"evidence\": [\n        \"원장: N02 / 1646b43a6e656332\"\n      ]\n    }\n  ],\n  \"evidence\": [],\n  \"metrics\": {},\n  \"delta\": [],\n  \"needs_check\": []\n}",
+      "name": "run_gate"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "write_decision",
+          "args": {
+            "reason_code": "DUPLICATE",
+            "action": "SILENT",
+            "note": "동일 공고가 이미 처리된 이력이 있어 침묵합니다.",
+            "notice_id": "N02"
+          }
+        }
+      ],
+      "name": "gatekeeper"
+    },
+    {
+      "role": "tool",
+      "content": "원장에 기록했다: SILENT/DUPLICATE — 동일 공고가 이미 처리된 이력이 있어 침묵합니다.",
+      "name": "write_decision"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "name": "gatekeeper"
+    }
+  ]
+}
