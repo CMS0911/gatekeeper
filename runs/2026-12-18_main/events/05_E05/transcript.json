@@ -30,10 +30,10 @@
         {
           "name": "write_decision",
           "args": {
-            "note": "마감일(2026-12-14) 경과로 인한 침묵",
-            "notice_id": "N04",
             "reason_code": "EXPIRED",
-            "action": "SILENT"
+            "action": "SILENT",
+            "notice_id": "N04",
+            "note": "마감 경과 (2026-12-14)로 인한 침묵 판정."
           }
         }
       ],
@@ -41,12 +41,12 @@
     },
     {
       "role": "tool",
-      "content": "원장에 기록했다: SILENT/EXPIRED — 마감일(2026-12-14) 경과로 인한 침묵",
+      "content": "원장에 기록했다: SILENT/EXPIRED — 마감 경과 (2026-12-14)로 인한 침묵 판정.",
       "name": "write_decision"
     },
     {
       "role": "ai",
-      "content": "",
+      "content": "OK.",
       "name": "gatekeeper"
     }
   ]

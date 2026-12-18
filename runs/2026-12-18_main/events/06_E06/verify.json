@@ -3,6 +3,7 @@
     "notice_id": "N05",
     "expected": "NOT_RECOMMENDED/INELIGIBLE",
     "recorded": "CARD/INELIGIBLE",
-    "match": true
+    "match": true,
+    "auto": false
   }
 ]

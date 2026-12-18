@@ -1,6 +1,6 @@
 # 실행 요약 — 2026-12-18_startup
 
-- 목표(goal): `startup_funding` · 모델: `google_genai:gemini-3.5-flash-lite` · 이벤트 10건
+- 목표(goal): `startup_funding` · 모델: `google_genai:gemini-3.1-flash-lite` · 이벤트 10건
 
 | # | 이벤트 | 공고 | 판정 | 사유 | 기록 일치 |
 |---|---|---|---|---|---|

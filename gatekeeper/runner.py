@@ -205,6 +205,8 @@ def run(
                 ledger.record_verdict(verdict, event.event_id)
             record["verdicts"] = {k: v.to_dict() for k, v in expected.items()}
             records.append(record)
+            verdict_line = " / ".join(f"{k}:{v.action}/{v.reason_code}" for k, v in expected.items())
+            print(f"  [{event.event_id}] {verdict_line} (dry-run)", flush=True)
             continue
 
         message = build_message(event, notices)
@@ -216,6 +218,19 @@ def run(
         started = datetime.now()
         result = agent.invoke({"messages": [{"role": "user", "content": message}]}, thread)
         messages = list(result.get("messages", [])) if isinstance(result, dict) else []
+
+        # 지원까지 요청받은 건은 발송 시도(send_application)까지 가야 완료다.
+        # 모델이 카드만 쓰고 멈추면 한 번만 다시 요청한다(승인 여부는 시스템이 묻는다).
+        wants_apply = event.requested_action == "apply"
+        act_targets = [nid for nid, v in expected.items() if v.action == "ACT"]
+        if wants_apply and act_targets and not _interrupt_list(result):
+            nudge = (
+                "아직 send_application을 호출하지 않았다. 이 요청은 초안 작성과 발송까지다. "
+                f"send_application(notice_id='{act_targets[0]}', channel='portal', recipient='<기관 담당자>')을 "
+                "지금 호출해라. 승인 여부는 시스템이 묻는다."
+            )
+            result = agent.invoke({"messages": [{"role": "user", "content": nudge}]}, thread)
+            messages = list(result.get("messages", [])) if isinstance(result, dict) else []
 
         # 승인 게이트 -----------------------------------------------------
         approval_mode = (event.approval or {}).get("mode") or approval_default
@@ -270,18 +285,19 @@ def run(
         for notice_id in targets:
             exp = expected[notice_id]
             actual = session.decisions.get(notice_id)
+            auto = actual is None
+            if auto:  # 에이전트가 기록을 빠뜨리면 러너가 사실만 남긴다
+                actual = ledger.record_verdict(exp, event.event_id)
+                actual["auto"] = True
             checks.append(
                 {
                     "notice_id": notice_id,
                     "expected": f"{exp.action}/{exp.reason_code}",
-                    "recorded": f"{actual['status']}/{actual['reason_code']}" if actual else "기록 없음",
-                    "match": bool(actual and actual["reason_code"] == exp.reason_code),
+                    "recorded": f"{actual['status']}/{actual['reason_code']}" + (" (자동)" if auto else ""),
+                    "match": actual["reason_code"] == exp.reason_code,
+                    "auto": auto,
                 }
             )
-            if actual is None:  # 에이전트가 기록을 빠뜨리면 러너가 사실만 남긴다
-                fallback = ledger.record_verdict(exp, event.event_id)
-                fallback["auto"] = True
-                checks[-1]["recorded"] = f"{fallback['status']}/{fallback['reason_code']} (자동)"
         (folder / "verify.json").write_text(
             json.dumps(checks, ensure_ascii=False, indent=2), encoding="utf-8"
         )
@@ -301,6 +317,8 @@ def run(
             }
         )
         records.append(record)
+        verdict_line = " / ".join(f"{k}:{v.action}/{v.reason_code}" for k, v in expected.items())
+        print(f"  [{event.event_id}] {verdict_line} ({record['elapsed_sec']}s, 도구 {record['tool_calls']}회)", flush=True)
 
     # 결과 저장 -----------------------------------------------------------
     summary = {

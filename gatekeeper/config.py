@@ -16,7 +16,7 @@ EVENT_DIR = EVENTS_DIR = REPO_ROOT / "events"
 RUNS_DIR = REPO_ROOT / "runs"
 
 # 실행 모델. `provider:model` 형식 (LangChain init_chat_model).
-DEFAULT_MODEL = os.environ.get("GATEKEEPER_MODEL", "google_genai:gemini-3.5-flash-lite")
+DEFAULT_MODEL = os.environ.get("GATEKEEPER_MODEL", "google_genai:gemini-3.1-flash-lite")
 
 
 def today_kst() -> date:

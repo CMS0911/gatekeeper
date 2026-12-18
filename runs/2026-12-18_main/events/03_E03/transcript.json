@@ -30,9 +30,9 @@
         {
           "name": "write_decision",
           "args": {
-            "notice_id": "N02",
-            "note": "중복 공고 (이미 처리된 내용과 동일)",
             "action": "SILENT",
+            "notice_id": "N02",
+            "note": "기 처리된 공고(DUPLICATE)로, 시스템 규칙에 따라 침묵함.",
             "reason_code": "DUPLICATE"
           }
         }
@@ -41,12 +41,12 @@
     },
     {
       "role": "tool",
-      "content": "원장에 기록했다: SILENT/DUPLICATE — 중복 공고 (이미 처리된 내용과 동일)",
+      "content": "원장에 기록했다: SILENT/DUPLICATE — 기 처리된 공고(DUPLICATE)로, 시스템 규칙에 따라 침묵함.",
       "name": "write_decision"
     },
     {
       "role": "ai",
-      "content": "",
+      "content": "끝.",
       "name": "gatekeeper"
     }
   ]

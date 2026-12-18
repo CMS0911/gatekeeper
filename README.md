@@ -7,7 +7,7 @@ LangChain **Personal Agent Hackathon** 출품작. Deep Agents(0.7.53) 기반 1�
 남은 건의 **판단카드 · 마감 역산 체크리스트 · 지원초안**까지 만든다. 발송은 **승인 후에만**.
 
 - 팀: 최민서 (1인)
-- 실행 모델: `google_genai:gemini-3.5-flash-lite`
+- 실행 모델: `google_genai:gemini-3.1-flash-lite`
 - 실행 기록: [`runs/2026-12-18_main/SUMMARY.md`](runs/2026-12-18_main/SUMMARY.md) — 공고 13건 판정(재도착 1건 포함 14행), **말을 건 8건 / 침묵 6건**
 
 ---
@@ -26,7 +26,7 @@ python run.py --tag my-run
 python run.py --dry-run                 # LLM 없이 판문만 (0.1초, 회귀 확인용)
 python run.py --profile data/profile_startup.json --tag startup   # 개인화 A/B
 python run.py --only E08                # 이벤트 하나만
-pytest -q                               # 판문 회귀 테스트 15개
+pytest -q                               # 판문·가드레일 테스트 20개
 ```
 
 `GATEKEEPER_TODAY=2026-12-18`을 주면 판정 기준일을 고정해 **언제 돌려도 같은 결과**가 난다(심사 재현용).
@@ -118,7 +118,7 @@ daily_batch      →   (세션) 일일 상한              →   send_applicatio
 | 항목 | 위치 |
 |---|---|
 | 설명서 10쪽 + 부록 A~D | `docs/langchain-hackathon_최민서_설명서_v1.pdf` (원본 `docs/설명서_본문.md` · `docs/설명서_부록.md`) |
-| 데모 영상 1분 43초 | `docs/문지기_데모.mp4` — 실제 실행 기록을 화면으로 재생 + 나레이션 |
+| 데모 영상 1분 44초 | `docs/문지기_데모.mp4` — 실제 실행 기록을 화면으로 재생 + 나레이션 |
 | 실행 기록 | `runs/2026-12-18_main/` (판단 14행 · 카드 13장 · outbox 1건) |
 | 문서 재생성 | `python tools/build_pdf.py` · `python tools/gen_appendix.py` · `python tools/make_video.py` |
 
@@ -141,7 +141,7 @@ daily_batch      →   (세션) 일일 상한              →   send_applicatio
 | 구분 | 내용 |
 |---|---|
 | 기존(참고만) | `bemyagent-mcp-server`의 "규칙표 JSON + 결정적 판정 + 테스트" 구조 패턴 |
-| **새로 구현** | 판문 6개·도구 8개·이벤트 하네스·원장·카드 렌더러·개인화 A/B·데이터 17건·테스트 15개 전부 |
+| **새로 구현** | 판문 6개·도구 8개·이벤트 하네스·원장·카드 렌더러·개인화 A/B·데이터 17건·테스트 20개 전부 |
 
 도메인(지원 공고 관문)과 코드는 새로 만들었다. 기존 출품작 코드는 한 줄도 쓰지 않았다.
 

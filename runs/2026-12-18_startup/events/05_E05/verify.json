@@ -3,6 +3,7 @@
     "notice_id": "N04",
     "expected": "SILENT/EXPIRED",
     "recorded": "SILENT/EXPIRED",
-    "match": true
+    "match": true,
+    "auto": false
   }
 ]

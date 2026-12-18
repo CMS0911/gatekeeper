@@ -27,7 +27,7 @@ def build_agent(session: Session, model: str | None = None) -> Any:
                     "판단카드에 붙일 '원문 대조표'가 필요할 때 부른다."
                 ),
                 "system_prompt": EXTRACTOR_PROMPT,
-                "tools": [by_name["load_notice"]],
+                "tools": [by_name["load_notice"], by_name["submit_extraction"]],
                 "model": model or DEFAULT_MODEL,
             }
         ],

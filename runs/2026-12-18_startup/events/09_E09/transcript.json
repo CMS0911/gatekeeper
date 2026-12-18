@@ -30,10 +30,10 @@
         {
           "name": "write_decision",
           "args": {
-            "notice_id": "N08",
-            "note": "G6_정합 불패: 현재 목표(startup_funding)와 무관한 공고(employment)",
             "action": "SILENT",
-            "reason_code": "OUT_OF_SCOPE"
+            "note": "현재 목표(startup_funding)와 무관한 분야이므로 판단 후 침묵함.",
+            "reason_code": "OUT_OF_SCOPE",
+            "notice_id": "N08"
           }
         }
       ],
@@ -41,7 +41,7 @@
     },
     {
       "role": "tool",
-      "content": "원장에 기록했다: SILENT/OUT_OF_SCOPE — G6_정합 불패: 현재 목표(startup_funding)와 무관한 공고(employment)",
+      "content": "원장에 기록했다: SILENT/OUT_OF_SCOPE — 현재 목표(startup_funding)와 무관한 분야이므로 판단 후 침묵함.",
       "name": "write_decision"
     },
     {

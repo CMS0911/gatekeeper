@@ -3,6 +3,7 @@
     "notice_id": "N03",
     "expected": "SILENT/ALREADY_HANDLED",
     "recorded": "SILENT/ALREADY_HANDLED",
-    "match": true
+    "match": true,
+    "auto": false
   }
 ]

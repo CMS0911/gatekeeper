@@ -41,6 +41,7 @@ class Session:
     event: Event | None = None
     batch_policy: dict[str, Any] | None = None
     verdicts: dict[str, Verdict] = field(default_factory=dict)
+    subagent_reports: dict[str, str] = field(default_factory=dict)
     decisions: dict[str, dict[str, Any]] = field(default_factory=dict)
     cards: dict[str, list[str]] = field(default_factory=dict)
     cards_log: list[dict[str, str]] = field(default_factory=list)
@@ -148,6 +149,17 @@ def build_tools(session: Session) -> list[BaseTool]:
         return json.dumps(verdict.to_dict(), ensure_ascii=False, indent=2)
 
     @tool
+    def submit_extraction(notice_id: str, table: str) -> str:
+        """(요건심사관 전용) 원문 대조표를 제출한다. 메인 에이전트가 이 표를 받아 카드에 붙인다."""
+        path = session.paths.run_dir / "extraction"
+        path.mkdir(parents=True, exist_ok=True)
+        event_key = session.event.event_id if session.event else "event"
+        (path / f"{event_key}_{notice_id}.md").write_text(table, encoding="utf-8")
+        session.subagent_reports[notice_id] = table
+        session.log("submit_extraction", {"notice_id": notice_id}, f"대조표 {len(table)}자 제출")
+        return f"대조표를 제출받았다({len(table)}자). 메인 에이전트가 판단카드에 붙인다."
+
+    @tool
     def write_decision(notice_id: str, action: str, reason_code: str, note: str) -> str:
         """판단을 원장(ledger)에 기록한다. 카드를 만들지 않는 침묵도 반드시 여기 남긴다.
 
@@ -204,6 +216,15 @@ def build_tools(session: Session) -> list[BaseTool]:
             )
         if verdict.action == "NOT_RECOMMENDED" and kind != "판단카드":
             return "거부: 추천하지 않는 건에는 짧은 판단카드만 쓸 수 있다."
+        wants_apply = bool(session.event and session.event.requested_action == "apply")
+        if kind == "판단카드" and verdict.action == "ACT" and wants_apply:
+            if notice_id not in session.subagent_reports:
+                session.log("write_card", {"notice_id": notice_id, "kind": kind}, "거부: 원문 대조 없음")
+                return (
+                    "거부: 지원까지 요청받은 건은 판단카드 전에 원문 대조가 필요하다. "
+                    "`task` 도구로 '요건심사관'에게 원문 대조를 맡겨라. "
+                    "심사관이 submit_extraction으로 대조표를 제출하면 다시 호출하면 된다."
+                )
         slug = ALLOWED_CARD_KINDS.get(kind)
         if slug is None:
             return f"거부: kind는 {', '.join(ALLOWED_CARD_KINDS)} 중 하나여야 한다."
@@ -233,6 +254,12 @@ def build_tools(session: Session) -> list[BaseTool]:
         if verdict is None or verdict.action != "ACT":
             session.log("send_application", {"notice_id": notice_id}, "거부: ACT 아님")
             return "거부: ACT 판정을 받은 건만 발송할 수 있다."
+        if notice_id not in session.decisions:
+            session.log("send_application", {"notice_id": notice_id}, "거부: 판단 기록 없음")
+            return (
+                "거부: 외부로 나가는 행동 전에 판단 기록이 원장에 있어야 한다. "
+                "write_decision(notice_id, action, reason_code, note)을 먼저 남겨라."
+            )
         draft_path = session.paths.cards_dir / f"{notice_id}_draft.md"
         if not draft_path.exists():
             session.log("send_application", {"notice_id": notice_id}, "거부: 초안 없음")
@@ -270,4 +297,5 @@ def build_tools(session: Session) -> list[BaseTool]:
         write_decision,
         write_card,
         send_application,
+        submit_extraction,
     ]

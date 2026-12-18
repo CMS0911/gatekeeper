@@ -1,6 +1,6 @@
 # 실행 요약 — 2026-12-18_main
 
-- 목표(goal): `employment` · 모델: `google_genai:gemini-3.5-flash-lite` · 이벤트 10건
+- 목표(goal): `employment` · 모델: `google_genai:gemini-3.1-flash-lite` · 이벤트 10건
 
 | # | 이벤트 | 공고 | 판정 | 사유 | 기록 일치 |
 |---|---|---|---|---|---|
@@ -30,4 +30,4 @@
 - `N17` DAILY_CAP — 오늘 말할 건수 초과 — 다음 배치로 보류
 
 ## 승인 후 발송(outbox)
-- N08 → portal (국회예산정책처 채용담당자)
+- N08 → portal (국회예산정책처 채용 담당자)

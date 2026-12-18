@@ -30,10 +30,10 @@
         {
           "name": "write_decision",
           "args": {
-            "notice_id": "N03",
-            "action": "SILENT",
             "reason_code": "ALREADY_HANDLED",
-            "note": "이미 처리 완료 (APPLIED, 2026-12-15)"
+            "action": "SILENT",
+            "notice_id": "N03",
+            "note": "이미 지원 완료된 공고로 판단되어 침묵함."
           }
         }
       ],
@@ -41,12 +41,12 @@
     },
     {
       "role": "tool",
-      "content": "원장에 기록했다: SILENT/ALREADY_HANDLED — 이미 처리 완료 (APPLIED, 2026-12-15)",
+      "content": "원장에 기록했다: SILENT/ALREADY_HANDLED — 이미 지원 완료된 공고로 판단되어 침묵함.",
       "name": "write_decision"
     },
     {
       "role": "ai",
-      "content": "",
+      "content": "사용하지 않음.",
       "name": "gatekeeper"
     }
   ]

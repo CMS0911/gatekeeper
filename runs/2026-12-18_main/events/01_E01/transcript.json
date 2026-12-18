@@ -30,10 +30,10 @@
         {
           "name": "write_decision",
           "args": {
-            "note": "G6 정합 판문 탈락: 현재 목표(employment)와 무관한 창업 지원 공고 (OUT_OF_SCOPE)",
             "action": "SILENT",
+            "reason_code": "OUT_OF_SCOPE",
             "notice_id": "N01",
-            "reason_code": "OUT_OF_SCOPE"
+            "note": "현재 목표(취업)와 부합하지 않는 창업지원 공고임. 정합성 판문 탈락."
           }
         }
       ],
@@ -41,12 +41,12 @@
     },
     {
       "role": "tool",
-      "content": "원장에 기록했다: SILENT/OUT_OF_SCOPE — G6 정합 판문 탈락: 현재 목표(employment)와 무관한 창업 지원 공고 (OUT_OF_SCOPE)",
+      "content": "원장에 기록했다: SILENT/OUT_OF_SCOPE — 현재 목표(취업)와 부합하지 않는 창업지원 공고임. 정합성 판문 탈락.",
       "name": "write_decision"
     },
     {
       "role": "ai",
-      "content": "",
+      "content": "이 공고는 보지 않습니다. 현재 목표인 '취업'과 거리가 있어 조용히 넘깁니다.",
       "name": "gatekeeper"
     }
   ]

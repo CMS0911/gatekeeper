@@ -74,54 +74,46 @@
         {
           "name": "write_decision",
           "args": {
-            "action": "SILENT",
-            "note": "일일 상한 초과로 인한 보류",
             "notice_id": "N11",
+            "note": "일일 처리 상한(DAILY_CAP) 초과로 인한 보류. 다음 배치 대상.",
+            "action": "SILENT",
             "reason_code": "DAILY_CAP"
           }
         },
         {
           "name": "write_decision",
           "args": {
-            "note": "일일 상한 초과로 인한 보류",
             "reason_code": "DAILY_CAP",
-            "action": "SILENT",
-            "notice_id": "N12"
+            "note": "일일 처리 상한(DAILY_CAP) 초과로 인한 보류. 다음 배치 대상.",
+            "notice_id": "N12",
+            "action": "SILENT"
           }
         },
         {
           "name": "write_decision",
           "args": {
-            "action": "SILENT",
-            "note": "일일 상한 초과로 인한 보류",
             "notice_id": "N13",
+            "note": "일일 처리 상한(DAILY_CAP) 초과로 인한 보류. 다음 배치 대상.",
+            "action": "SILENT",
             "reason_code": "DAILY_CAP"
           }
         },
         {
           "name": "write_decision",
           "args": {
-            "reason_code": "ACT",
-            "action": "ACT",
             "notice_id": "N16",
-            "note": "ACT 판정: 2027 공공데이터·AI 활용 아이디어 공모전"
+            "action": "ACT",
+            "note": "공모전 목표 부합, 자격 충족. 판단카드 생성.",
+            "reason_code": "ACT"
           }
         },
         {
           "name": "write_decision",
           "args": {
-            "notice_id": "N17",
-            "action": "SILENT",
             "reason_code": "DAILY_CAP",
-            "note": "일일 상한 초과로 인한 보류"
-          }
-        },
-        {
-          "name": "write_card",
-          "args": {
-            "notice_id": "N16",
-            "content": "- 결론: [지원 추천] 2027 공공데이터·AI 활용 아이디어 공모전 (마감 D-21)\n- 근거: 공공데이터·AI 활용 창업 지원 목표와 정합성 일치, 개인/팀 자격 충족\n- 오늘 할 일:\n  1. 공모전 참가 요강 및 지정 데이터 목록 확인\n  2. 아이디어 구상 및 5인 이하 팀원 구성 여부 검토\n  3. 아이디어 기획서 초안 작성 착수",
-            "kind": "판단카드"
+            "note": "일일 처리 상한(DAILY_CAP) 초과로 인한 보류. 다음 배치 대상.",
+            "notice_id": "N17",
+            "action": "SILENT"
           }
         }
       ],
@@ -129,28 +121,43 @@
     },
     {
       "role": "tool",
-      "content": "원장에 기록했다: SILENT/DAILY_CAP — 일일 상한 초과로 인한 보류",
+      "content": "원장에 기록했다: SILENT/DAILY_CAP — 일일 처리 상한(DAILY_CAP) 초과로 인한 보류. 다음 배치 대상.",
       "name": "write_decision"
     },
     {
       "role": "tool",
-      "content": "원장에 기록했다: SILENT/DAILY_CAP — 일일 상한 초과로 인한 보류",
+      "content": "원장에 기록했다: SILENT/DAILY_CAP — 일일 처리 상한(DAILY_CAP) 초과로 인한 보류. 다음 배치 대상.",
       "name": "write_decision"
     },
     {
       "role": "tool",
-      "content": "원장에 기록했다: SILENT/DAILY_CAP — 일일 상한 초과로 인한 보류",
+      "content": "원장에 기록했다: SILENT/DAILY_CAP — 일일 처리 상한(DAILY_CAP) 초과로 인한 보류. 다음 배치 대상.",
       "name": "write_decision"
     },
     {
       "role": "tool",
-      "content": "원장에 기록했다: ACT/ACT — ACT 판정: 2027 공공데이터·AI 활용 아이디어 공모전",
+      "content": "원장에 기록했다: ACT/ACT — 공모전 목표 부합, 자격 충족. 판단카드 생성.",
       "name": "write_decision"
     },
     {
       "role": "tool",
-      "content": "원장에 기록했다: SILENT/DAILY_CAP — 일일 상한 초과로 인한 보류",
+      "content": "원장에 기록했다: SILENT/DAILY_CAP — 일일 처리 상한(DAILY_CAP) 초과로 인한 보류. 다음 배치 대상.",
       "name": "write_decision"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "write_card",
+          "args": {
+            "kind": "판단카드",
+            "notice_id": "N16",
+            "content": "결론: 2027 공공데이터·AI 활용 아이디어 공모전 지원 추천.\n근거: 개인 또는 5인 이하 팀으로 자격 요건을 완벽히 충족함.\n오늘 할 일: \n1. 공모전 가이드라인 및 핵심 주제 확인\n2. 아이디어 기획서 초안 구상\n3. 팀원 구성 또는 개인 참가 여부 결정"
+          }
+        }
+      ],
+      "name": "gatekeeper"
     },
     {
       "role": "tool",
@@ -164,9 +171,9 @@
         {
           "name": "write_card",
           "args": {
-            "kind": "체크리스트",
-            "content": "- 오늘: 공모전 요강 확인 및 지정 데이터 검토\n- D-3: 아이디어 기획서 초안 작성\n- D-1: 기획서 수정 및 최종 검토\n- 마감일: 지원서 제출 완료",
-            "notice_id": "N16"
+            "notice_id": "N16",
+            "content": "- 오늘: 공모전 가이드라인 및 핵심 주제 확인\n- D-3: 아이디어 기획서 초안 작성\n- D-1: 기획서 검토 및 보완\n- 마감일: 최종 서류 제출",
+            "kind": "체크리스트"
           }
         }
       ],
@@ -179,7 +186,7 @@
     },
     {
       "role": "ai",
-      "content": "- **[N16] 2027 공공데이터·AI 활용 아이디어 공모전**\n  - 결론: 지원 추천 (ACT)\n  - 근거: 공공데이터·AI 활용 및 창업 지원 목표와 일치, 자격 요건 충족\n  - 오늘 할 일: \n    1. 공모전 참가 요강 및 지정 데이터 목록 확인\n    2. 아이디어 구상 및 팀 구성 여부 검토\n    3. 아이디어 기획서 초안 작성 착수\n\n- **N11, N12, N13, N17**: 일일 상한 규칙에 따라 SILENT(보류) 처리 완료.",
+      "content": "N16 공고에 대해 판단카드와 체크리스트를 생성했습니다. 나머지 공고(N11, N12, N13, N17)는 일일 처리 상한에 따라 보류되었습니다.\n\n**N16: [샘플] 2027 공공데이터·AI 활용 아이디어 공모전**\n- 결론: 지원 추천\n- 근거: 자격 요건(개인 또는 5인 이하 팀) 충족\n- 관련 문서는 `cards/` 디렉토리에 저장했습니다.",
       "name": "gatekeeper"
     }
   ]

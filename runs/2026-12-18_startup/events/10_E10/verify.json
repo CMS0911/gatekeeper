@@ -3,30 +3,35 @@
     "notice_id": "N11",
     "expected": "SILENT/DAILY_CAP",
     "recorded": "SILENT/DAILY_CAP",
-    "match": true
+    "match": true,
+    "auto": false
   },
   {
     "notice_id": "N12",
     "expected": "SILENT/DAILY_CAP",
     "recorded": "SILENT/DAILY_CAP",
-    "match": true
+    "match": true,
+    "auto": false
   },
   {
     "notice_id": "N13",
     "expected": "SILENT/DAILY_CAP",
     "recorded": "SILENT/DAILY_CAP",
-    "match": true
+    "match": true,
+    "auto": false
   },
   {
     "notice_id": "N16",
     "expected": "ACT/ACT",
     "recorded": "CARD/ACT",
-    "match": true
+    "match": true,
+    "auto": false
   },
   {
     "notice_id": "N17",
     "expected": "SILENT/DAILY_CAP",
     "recorded": "SILENT/DAILY_CAP",
-    "match": true
+    "match": true,
+    "auto": false
   }
 ]

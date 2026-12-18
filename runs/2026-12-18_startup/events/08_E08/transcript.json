@@ -30,9 +30,9 @@
         {
           "name": "write_decision",
           "args": {
-            "note": "G6 정합 판문 탈락: 현재 목표(startup_funding)와 무관한 채용 공고(employment)임.",
-            "reason_code": "OUT_OF_SCOPE",
+            "note": "현재 목표(startup_funding)와 무관한 채용 공고(서울특별시 임기제공무원)로, 정합성 판문에서 부적합 판정을 받아 침묵 처리함.",
             "notice_id": "N07",
+            "reason_code": "OUT_OF_SCOPE",
             "action": "SILENT"
           }
         }
@@ -41,7 +41,7 @@
     },
     {
       "role": "tool",
-      "content": "원장에 기록했다: SILENT/OUT_OF_SCOPE — G6 정합 판문 탈락: 현재 목표(startup_funding)와 무관한 채용 공고(employment)임.",
+      "content": "원장에 기록했다: SILENT/OUT_OF_SCOPE — 현재 목표(startup_funding)와 무관한 채용 공고(서울특별시 임기제공무원)로, 정합성 판문에서 부적합 판정을 받아 침묵 처리함.",
       "name": "write_decision"
     },
     {

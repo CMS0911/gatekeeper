@@ -32,12 +32,6 @@
           "args": {
             "notice_id": "N06"
           }
-        },
-        {
-          "name": "run_gate",
-          "args": {
-            "notice_id": "N06"
-          }
         }
       ],
       "name": "gatekeeper"
@@ -46,6 +40,19 @@
       "role": "tool",
       "content": "{\n  \"notice_id\": \"N06\",\n  \"title\": \"[샘플] 2027 마포구 청년 디지털 일자리 사업 참여자 모집\",\n  \"organization\": \"마포구청 일자리경제과\",\n  \"url\": \"https://www.mapo.go.kr/ (샘플 — 실제 공고 아님)\",\n  \"category\": \"employment\",\n  \"source_type\": \"synthetic_sample\",\n  \"deadline\": \"2026-12-31T18:00:00+09:00\",\n  \"collected_at\": \"2026-12-18\",\n  \"requirements\": [\n    \"참여신청서\",\n    \"이력서\",\n    \"포트폴리오\"\n  ],\n  \"requirements_verified\": true,\n  \"eligibility\": {\n    \"age_max\": 39,\n    \"age_min\": 19,\n    \"business_registered_required\": null,\n    \"employment_status\": [\n      \"미취업자\"\n    ],\n    \"region\": null,\n    \"team_size_max\": null,\n    \"career_min_years\": null,\n    \"student_only\": null,\n    \"clauses\": [],\n    \"verification_needed\": []\n  },\n  \"contact\": \"02-3153-8000\",\n  \"revision_note\": \"마감 연장(12-19 → 12-31) 및 제출서류 축소(4종 → 3종)\",\n  \"body_excerpt\": \"디지털 직무 6개월 계약직. 마감이 2026-12-19에서 12-31로 연장되고 제출서류가 4종에서 3종으로 줄었다(변경 공고).\",\n  \"raw_text\": \"디지털 직무 6개월 계약직. 마감이 2026-12-19에서 12-31로 연장되고 제출서류가 4종에서 3종으로 줄었다(변경 공고).\"\n}",
       "name": "load_notice"
+    },
+    {
+      "role": "ai",
+      "content": "",
+      "tool_calls": [
+        {
+          "name": "run_gate",
+          "args": {
+            "notice_id": "N06"
+          }
+        }
+      ],
+      "name": "gatekeeper"
     },
     {
       "role": "tool",
@@ -59,10 +66,10 @@
         {
           "name": "write_decision",
           "args": {
-            "action": "SILENT",
-            "note": "이전 이력 없음. 변경 공고 반영하여 재판정했으나 정합(G6) 미달(현재 목표 startup_funding와 무관한 employment 분야). 침묵 처리.",
+            "note": "공고 변경(마감 연장, 서류 축소) 확인했으나, 현재 최민서 님의 목표(스타트업 투자 유치 및 경진대회)와 무관한 공공 일자리 공고임. SILENT 판정.",
             "reason_code": "OUT_OF_SCOPE",
-            "notice_id": "N06"
+            "notice_id": "N06",
+            "action": "SILENT"
           }
         }
       ],
@@ -70,12 +77,12 @@
     },
     {
       "role": "tool",
-      "content": "원장에 기록했다: SILENT/OUT_OF_SCOPE — 이전 이력 없음. 변경 공고 반영하여 재판정했으나 정합(G6) 미달(현재 목표 startup_funding와 무관한 employment 분야). 침묵 처리.",
+      "content": "원장에 기록했다: SILENT/OUT_OF_SCOPE — 공고 변경(마감 연장, 서류 축소) 확인했으나, 현재 최민서 님의 목표(스타트업 투자 유치 및 경진대회)와 무관한 공공 일자리 공고임. SILENT 판정.",
       "name": "write_decision"
     },
     {
       "role": "ai",
-      "content": "",
+      "content": "이 공고는 최민서 님의 목표와 무관하여 더 이상 진행하지 않습니다. 관련 기록을 원장에 남겼습니다.",
       "name": "gatekeeper"
     }
   ]

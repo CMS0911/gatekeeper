@@ -30,10 +30,10 @@
         {
           "name": "write_decision",
           "args": {
-            "reason_code": "DUPLICATE",
             "action": "SILENT",
-            "note": "동일 공고가 이미 처리된 이력이 있어 침묵합니다.",
-            "notice_id": "N02"
+            "reason_code": "DUPLICATE",
+            "notice_id": "N02",
+            "note": "이미 처리된 공고(중복)로 침묵 판정."
           }
         }
       ],
@@ -41,12 +41,12 @@
     },
     {
       "role": "tool",
-      "content": "원장에 기록했다: SILENT/DUPLICATE — 동일 공고가 이미 처리된 이력이 있어 침묵합니다.",
+      "content": "원장에 기록했다: SILENT/DUPLICATE — 이미 처리된 공고(중복)로 침묵 판정.",
       "name": "write_decision"
     },
     {
       "role": "ai",
-      "content": "",
+      "content": "본 공고는 이미 처리된 내용으로, 침묵 판정하였습니다.",
       "name": "gatekeeper"
     }
   ]
