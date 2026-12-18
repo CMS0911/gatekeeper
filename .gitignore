@@ -7,3 +7,9 @@ runs/*/
 !runs/2026-12-18_main/
 !runs/2026-12-18_startup/
 tmp/
+docs/audio/
+docs/_f*.png
+docs/_preview.pdf
+docs/_t.pdf
+docs/_full.md
+docs/_sep.md
